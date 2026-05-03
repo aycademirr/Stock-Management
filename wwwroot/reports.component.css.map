@@ -1,0 +1,7 @@
+{
+  "version": 3,
+  "sources": ["src/app/features/reports/reports.component.scss"],
+  "sourcesContent": [".intro {\r\n  margin: 0 0 1.25rem;\r\n  line-height: 1.5;\r\n  color: var(--text-color-secondary);\r\n}\r\n\r\n.empty {\r\n  margin: 0 0 1rem;\r\n  color: var(--text-color-secondary);\r\n}\r\n\r\n:host ::ng-deep .reports-spinner {\r\n  display: block;\r\n  margin: 2rem auto;\r\n  width: 3rem;\r\n  height: 3rem;\r\n}\r\n"],
+  "mappings": ";AAAA,CAAA;AACE,UAAA,EAAA,EAAA;AACA,eAAA;AACA,SAAA,IAAA;;AAGF,CAAA;AACE,UAAA,EAAA,EAAA;AACA,SAAA,IAAA;;AAGF,MAAA,UAAA,CAAA;AACE,WAAA;AACA,UAAA,KAAA;AACA,SAAA;AACA,UAAA;;",
+  "names": []
+}

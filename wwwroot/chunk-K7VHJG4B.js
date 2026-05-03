@@ -1,0 +1,1 @@
+function i(s){let e=s.trim(),t="assets/products/";if(!e.startsWith(t))return e;let r=e.slice(t.length);return r?t+encodeURIComponent(r):e}function o(s,e){let t=s.trim();if(!t)return"";if(/^https?:\/\//i.test(t))return t;let r=i(t);if(r.startsWith("/uploads/")){let n=e.replace(/\/$/,"");return n?`${n}${r}`:r}return r}export{o as a};

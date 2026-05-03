@@ -1,0 +1,637 @@
+<p-toolbar>
+  <ng-template pTemplate="start">
+    <button
+      pButton
+      type="button"
+      icon="pi pi-refresh"
+      class="p-button-text"
+      (click)="loadProducts()"
+      pTooltip="Listeyi yenile"
+    ></button>
+    <button
+      pButton
+      type="button"
+      label="Yeni ürün"
+      icon="pi pi-plus"
+      (click)="openNewProduct()"
+    ></button>
+    <button
+      pButton
+      type="button"
+      [label]="lowStockOnly ? 'Tüm ürünler' : 'Kritik stok'"
+      [icon]="lowStockOnly ? 'pi pi-list' : 'pi pi-exclamation-triangle'"
+      class="p-button-secondary"
+      (click)="toggleLowStock()"
+    ></button>
+    <span class="threshold-label">Eşik:</span>
+    <p-inputNumber
+      [(ngModel)]="lowStockThreshold"
+      [min]="0"
+      [showButtons]="true"
+      inputId="threshold"
+      (ngModelChange)="onThresholdChange()"
+    />
+  </ng-template>
+  <ng-template pTemplate="end">
+    <button
+      pButton
+      type="button"
+      label="Stok hareketi"
+      icon="pi pi-arrows-v"
+      class="p-button-outlined"
+      (click)="openMovement()"
+    ></button>
+  </ng-template>
+</p-toolbar>
+
+@if (loading) {
+  <div class="loading-wrap">
+    <p-progressSpinner strokeWidth="4" />
+  </div>
+} @else {
+  <p-table
+    [value]="productsForTable()"
+    [paginator]="true"
+    [rows]="10"
+    [rowsPerPageOptions]="[10, 25, 50]"
+    [tableStyle]="{ 'min-width': '52rem' }"
+    dataKey="id"
+    [sortMode]="'single'"
+  >
+    <ng-template pTemplate="caption">
+      <div class="table-caption">
+        <input
+          pInputText
+          type="text"
+          placeholder="Ad, barkod no, kategori veya resim yolu…"
+          [(ngModel)]="tableFilterText"
+        />
+      </div>
+    </ng-template>
+    <ng-template pTemplate="header">
+      <tr>
+        <th class="col-thumb">Resim</th>
+        <th pSortableColumn="name">
+          Ürün <p-sortIcon field="name" />
+        </th>
+        <th pSortableColumn="categoryName">
+          Kategori <p-sortIcon field="categoryName" />
+        </th>
+        <th>Barkod no</th>
+        <th pSortableColumn="stockQuantity">
+          Stok <p-sortIcon field="stockQuantity" />
+        </th>
+        <th pSortableColumn="price">
+          Fiyat <p-sortIcon field="price" />
+        </th>
+        <th pSortableColumn="createdDate">
+          Oluşturulma <p-sortIcon field="createdDate" />
+        </th>
+        <th style="width: 16rem">İşlemler</th>
+      </tr>
+    </ng-template>
+    <ng-template pTemplate="body" let-p>
+      <tr>
+        <td class="col-thumb">
+          <img
+            class="product-thumb"
+            [src]="productImageSrc(p)"
+            [alt]="p.name"
+            (error)="onProductImageError($event)"
+          />
+        </td>
+        <td>{{ p.name }}</td>
+        <td>{{ p.categoryName }}</td>
+        <td>{{ p.barcode || "—" }}</td>
+        <td>
+          <p-tag
+            [value]="p.stockQuantity.toString()"
+            [severity]="isCritical(p) ? 'danger' : 'success'"
+          />
+        </td>
+        <td>{{ p.price | number: '1.2-2' }} ₺</td>
+        <td>{{ p.createdDate | date: 'short' }}</td>
+        <td>
+          <button
+            pButton
+            type="button"
+            icon="pi pi-qrcode"
+            class="p-button-text p-button-sm"
+            (click)="openLabelPdf(p)"
+            pTooltip="PDF etiket"
+          ></button>
+          <button
+            pButton
+            type="button"
+            icon="pi pi-pencil"
+            class="p-button-text p-button-sm"
+            (click)="openEdit(p)"
+            pTooltip="Düzenle"
+          ></button>
+          <button
+            pButton
+            type="button"
+            icon="pi pi-history"
+            class="p-button-text p-button-sm"
+            (click)="openMovementHistory(p)"
+            pTooltip="Hareket geçmişi"
+          ></button>
+          <button
+            pButton
+            type="button"
+            icon="pi pi-arrows-v"
+            class="p-button-text p-button-sm"
+            (click)="openMovement(p)"
+            pTooltip="Hareket"
+          ></button>
+          <button
+            pButton
+            type="button"
+            icon="pi pi-trash"
+            class="p-button-text p-button-danger p-button-sm"
+            (click)="deleteProduct(p)"
+            pTooltip="Sil"
+          ></button>
+        </td>
+      </tr>
+    </ng-template>
+    <ng-template pTemplate="emptymessage">
+      <tr>
+        <td colspan="8">Kayıt yok veya filtre sonucu boş.</td>
+      </tr>
+    </ng-template>
+  </p-table>
+}
+
+<p-dialog
+  [header]="editingProductId === null ? 'Yeni ürün' : 'Ürün düzenle'"
+  [(visible)]="productDialogVisible"
+  [modal]="true"
+  [style]="{ width: 'min(100%, 32rem)' }"
+  [draggable]="false"
+>
+  <form [formGroup]="productForm" class="form-grid">
+    <div class="field">
+      <label for="pname">Ad</label>
+      <input id="pname" pInputText formControlName="name" class="w-full" />
+    </div>
+    <div class="field">
+      <label for="pbar">Barkod no</label>
+      <input
+        id="pbar"
+        pInputText
+        formControlName="barcode"
+        class="w-full"
+        autocomplete="off"
+        placeholder="Boş: sistem 2… ile 8 hane atar"
+      />
+      <small class="field-hint"
+        >Barkod okuyucu veya elle giriş. Boş bırakırsanız ürüne özel 8 haneli barkod
+        no atanır.</small
+      >
+    </div>
+    <div class="field">
+      <label for="psup">Tedarikçi</label>
+      <p-dropdown
+        inputId="psup"
+        formControlName="supplierId"
+        [options]="supplierOptions"
+        optionLabel="label"
+        optionValue="value"
+        placeholder="Seçin"
+        [showClear]="true"
+        styleClass="w-full"
+        appendTo="body"
+      />
+    </div>
+    <div class="field product-image-field">
+      <label>Ürün görseli</label>
+      <input
+        #productImgFile
+        type="file"
+        accept="image/*"
+        class="hidden-file-input"
+        (change)="onProductImageFileSelected($event, productImgFile)"
+      />
+      <div class="product-image-row">
+        <img
+          class="product-dialog-thumb"
+          [src]="productDialogPreviewSrc()"
+          alt="Ürün önizleme"
+          (error)="onProductImageError($event)"
+        />
+        <div class="product-image-actions">
+          <button
+            pButton
+            type="button"
+            icon="pi pi-folder-open"
+            label="Bilgisayardan seç"
+            [loading]="imageUploading"
+            [disabled]="imageUploading || imageEditorVisible"
+            (click)="onPickProductImageFile(productImgFile)"
+          ></button>
+          <button
+            pButton
+            type="button"
+            icon="pi pi-times"
+            label="Temizle"
+            class="p-button-text p-button-secondary p-button-sm"
+            [disabled]="imageUploading || imageEditorVisible"
+            (click)="clearProductDialogImage(productImgFile)"
+          ></button>
+        </div>
+      </div>
+      <label class="muted-label" for="pimg-url">İsteğe bağlı: adres veya yüklemeden sonra gelen yol</label>
+      <input
+        id="pimg-url"
+        pInputText
+        formControlName="imageUrl"
+        class="w-full"
+        placeholder="https://… veya /uploads/product-images/… veya assets/…"
+      />
+      <small class="field-hint"
+        >Dosya seçince önce boyut ve filtre penceresi açılır; kaydettiğinizde JPEG olarak sunucuya
+        yüklenir. İsterseniz URL veya <code>assets/dosya.jpg</code> de girebilirsiniz.</small
+      >
+    </div>
+    <div class="field">
+      <label for="pcat">Kategori</label>
+      @if (categoryOptions.length === 0) {
+        <p class="category-empty">
+          Henüz kategori yok veya liste yüklenemedi. Önce en az bir kategori oluşturun.
+        </p>
+        <a
+          routerLink="/categories"
+          pButton
+          type="button"
+          label="Kategorilere git"
+          icon="pi pi-tags"
+          class="p-button-outlined w-full"
+          (click)="productDialogVisible = false"
+        ></a>
+      } @else {
+        <p-dropdown
+          inputId="pcat"
+          formControlName="categoryId"
+          [options]="categoryOptions"
+          optionLabel="label"
+          optionValue="value"
+          placeholder="Seçin"
+          styleClass="w-full"
+          [filter]="false"
+          appendTo="body"
+          [showClear]="true"
+          emptyMessage="Kategori bulunamadı"
+        />
+      }
+    </div>
+    @if (editingProductId === null) {
+      <div class="field">
+        <label for="pwh">İlk stok deposu</label>
+        <p-dropdown
+          inputId="pwh"
+          formControlName="initialWarehouseId"
+          [options]="warehouseOptions"
+          optionLabel="label"
+          optionValue="value"
+          placeholder="Seçin"
+          styleClass="w-full"
+          appendTo="body"
+        />
+      </div>
+      <div class="field">
+        <label for="pstock">İlk stok</label>
+        <p-inputNumber
+          inputId="pstock"
+          formControlName="stockQuantity"
+          [min]="0"
+          styleClass="w-full"
+        />
+      </div>
+    } @else if (editContext) {
+      <p class="hint">
+        Mevcut stok: <strong>{{ editContext.stockQuantity }}</strong> — değiştirmek
+        için stok hareketi kullanın.
+      </p>
+    }
+    <div class="field">
+      <label for="pprice">Fiyat</label>
+      <p-inputNumber
+        inputId="pprice"
+        formControlName="price"
+        mode="decimal"
+        [minFractionDigits]="2"
+        [maxFractionDigits]="2"
+        [min]="0"
+        styleClass="w-full"
+      />
+    </div>
+  </form>
+  <ng-template pTemplate="footer">
+    <button
+      pButton
+      type="button"
+      label="İptal"
+      class="p-button-text"
+      (click)="productDialogVisible = false"
+    ></button>
+    <button
+      pButton
+      type="button"
+      label="Kaydet"
+      icon="pi pi-check"
+      [loading]="saving"
+      [disabled]="
+        (editingProductId === null && categoryOptions.length === 0) ||
+        imageUploading ||
+        imageEditorVisible
+      "
+      (click)="saveProduct()"
+    ></button>
+  </ng-template>
+</p-dialog>
+
+<p-dialog
+  header="Resmi düzenle"
+  [(visible)]="imageEditorVisible"
+  (visibleChange)="onProductImageEditorVisibleChange($event)"
+  [modal]="true"
+  [style]="{ width: 'min(100%, 26rem)' }"
+  [draggable]="false"
+  [closable]="true"
+  (onHide)="onImageEditorDialogHide()"
+>
+  @if (imageEditorBitmap) {
+    <div class="image-editor-body">
+      <canvas #imageEditorCanvas class="image-editor-canvas" aria-label="Önizleme"></canvas>
+      <div class="image-editor-controls">
+        <div class="slider-field">
+          <span class="slider-label"
+            >Uzun kenar (en fazla {{ imageEditorMaxEdge }} px)</span
+          >
+          <p-slider
+            [(ngModel)]="imageEditorMaxEdge"
+            [min]="256"
+            [max]="2048"
+            [step]="64"
+            (onSlideEnd)="scheduleImageEditorPreviewRedraw()"
+            (ngModelChange)="scheduleImageEditorPreviewRedraw()"
+          />
+        </div>
+        <div class="slider-field">
+          <span class="slider-label">Parlaklık (%{{ imageEditorBrightness }})</span>
+          <p-slider
+            [(ngModel)]="imageEditorBrightness"
+            [min]="40"
+            [max]="180"
+            [step]="2"
+            (onSlideEnd)="scheduleImageEditorPreviewRedraw()"
+            (ngModelChange)="scheduleImageEditorPreviewRedraw()"
+          />
+        </div>
+        <div class="slider-field">
+          <span class="slider-label">Kontrast (%{{ imageEditorContrast }})</span>
+          <p-slider
+            [(ngModel)]="imageEditorContrast"
+            [min]="40"
+            [max]="180"
+            [step]="2"
+            (onSlideEnd)="scheduleImageEditorPreviewRedraw()"
+            (ngModelChange)="scheduleImageEditorPreviewRedraw()"
+          />
+        </div>
+        <div class="slider-field">
+          <span class="slider-label"
+            >Renk doygunluğu (%{{ imageEditorSaturation }})</span
+          >
+          <p-slider
+            [(ngModel)]="imageEditorSaturation"
+            [min]="0"
+            [max]="200"
+            [step]="2"
+            [disabled]="imageEditorGrayscale"
+            (onSlideEnd)="scheduleImageEditorPreviewRedraw()"
+            (ngModelChange)="scheduleImageEditorPreviewRedraw()"
+          />
+        </div>
+        <div class="checkbox-field">
+          <p-checkbox
+            inputId="img-gray"
+            [(ngModel)]="imageEditorGrayscale"
+            [binary]="true"
+            (ngModelChange)="scheduleImageEditorPreviewRedraw()"
+          />
+          <label for="img-gray">Siyah-beyaz</label>
+        </div>
+      </div>
+      <p class="image-editor-hint">
+        Önizleme küçültülmüş; kayıtta seçtiğiniz piksel sınırına göre tam çözünürlük kullanılır.
+      </p>
+    </div>
+  }
+  <ng-template pTemplate="footer">
+    <button
+      pButton
+      type="button"
+      label="İptal"
+      class="p-button-text"
+      [disabled]="imageUploading"
+      (click)="closeImageEditor()"
+    ></button>
+    <button
+      pButton
+      type="button"
+      label="Kaydet ve yükle"
+      icon="pi pi-cloud-upload"
+      [loading]="imageUploading"
+      [disabled]="!imageEditorBitmap || imageUploading"
+      (click)="confirmImageEditorAndUpload()"
+    ></button>
+  </ng-template>
+</p-dialog>
+
+<p-dialog
+  header="Stok hareketi"
+  [(visible)]="movementDialogVisible"
+  [modal]="true"
+  [style]="{ width: 'min(100%, 32rem)' }"
+  [draggable]="false"
+>
+  <form [formGroup]="movementForm" class="form-grid">
+    <div class="field">
+      <label for="mprod">Ürün</label>
+      <p-dropdown
+        inputId="mprod"
+        formControlName="productId"
+        [options]="products"
+        optionLabel="name"
+        optionValue="id"
+        placeholder="Seçin"
+        [filter]="true"
+        filterBy="name"
+        styleClass="w-full"
+        appendTo="body"
+      />
+    </div>
+    <div class="field">
+      <label for="mwh">Depo</label>
+      <p-dropdown
+        inputId="mwh"
+        formControlName="warehouseId"
+        [options]="warehouseOptions"
+        optionLabel="label"
+        optionValue="value"
+        styleClass="w-full"
+        appendTo="body"
+      />
+    </div>
+    <div class="field">
+      <label for="mqty">Miktar</label>
+      <p-inputNumber
+        inputId="mqty"
+        formControlName="quantity"
+        [min]="1"
+        styleClass="w-full"
+      />
+    </div>
+    <div class="field">
+      <label for="mtype">Yön</label>
+      <p-dropdown
+        inputId="mtype"
+        formControlName="movementType"
+        [options]="movementTypes"
+        optionLabel="label"
+        optionValue="value"
+        styleClass="w-full"
+        [filter]="false"
+        appendTo="body"
+      />
+    </div>
+    @if (movementForm.controls.movementType.value === 'IN') {
+      <div class="field">
+        <label for="msup">Tedarikçi (giriş)</label>
+        <p-dropdown
+          inputId="msup"
+          formControlName="supplierId"
+          [options]="supplierOptions"
+          optionLabel="label"
+          optionValue="value"
+          [showClear]="true"
+          placeholder="İsteğe bağlı"
+          styleClass="w-full"
+          appendTo="body"
+        />
+      </div>
+      <div class="field">
+        <label for="mlot">Parti / lot</label>
+        <input id="mlot" pInputText formControlName="lotCode" class="w-full" placeholder="Boş: GENEL" />
+      </div>
+      <div class="field">
+        <label for="mexp">SKT (isteğe bağlı)</label>
+        <input id="mexp" type="date" class="w-full" formControlName="expiryDate" />
+      </div>
+    } @else {
+      <div class="field">
+        <label for="mstr">Çıkış stratejisi</label>
+        <p-dropdown
+          inputId="mstr"
+          formControlName="outboundStrategy"
+          [options]="outboundStrategies"
+          optionLabel="label"
+          optionValue="value"
+          styleClass="w-full"
+          appendTo="body"
+        />
+      </div>
+    }
+  </form>
+  <ng-template pTemplate="footer">
+    <button
+      pButton
+      type="button"
+      label="İptal"
+      class="p-button-text"
+      (click)="movementDialogVisible = false"
+    ></button>
+    <button
+      pButton
+      type="button"
+      label="Kaydet"
+      icon="pi pi-check"
+      [loading]="saving"
+      (click)="saveMovement()"
+    ></button>
+  </ng-template>
+</p-dialog>
+
+<p-dialog
+  [header]="
+    historyProduct
+      ? 'Hareket geçmişi — ' + historyProduct.name
+      : 'Hareket geçmişi'
+  "
+  [(visible)]="historyDialogVisible"
+  [modal]="true"
+  [style]="{ width: '40rem' }"
+  [draggable]="false"
+  (onHide)="historyProduct = null; movementHistory = []"
+>
+  @if (historyLoading) {
+    <div class="loading-wrap">
+      <p-progressSpinner strokeWidth="4" />
+    </div>
+  } @else {
+    <p-table
+      [value]="movementHistory"
+      [tableStyle]="{ 'min-width': '100%' }"
+      dataKey="id"
+    >
+      <ng-template pTemplate="header">
+        <tr>
+          <th>Tarih</th>
+          <th>Depo</th>
+          <th>Yön</th>
+          <th>Miktar</th>
+        </tr>
+      </ng-template>
+      <ng-template pTemplate="body" let-m>
+        <tr>
+          <td>{{ m.date | date: 'short' }}</td>
+          <td>{{ m.warehouseName || "—" }}</td>
+          <td>
+            <p-tag
+              [value]="m.movementType === 'IN' ? 'Giriş' : 'Çıkış'"
+              [severity]="m.movementType === 'IN' ? 'success' : 'warn'"
+            />
+          </td>
+          <td>{{ m.quantity }}</td>
+        </tr>
+      </ng-template>
+      <ng-template pTemplate="emptymessage">
+        <tr>
+          <td colspan="4">Bu ürün için kayıtlı hareket yok.</td>
+        </tr>
+      </ng-template>
+    </p-table>
+  }
+  <ng-template pTemplate="footer">
+    <button
+      pButton
+      type="button"
+      label="Kapat"
+      class="p-button-text"
+      (click)="historyDialogVisible = false"
+    ></button>
+    @if (historyProduct) {
+      <button
+        pButton
+        type="button"
+        label="Yenile"
+        icon="pi pi-refresh"
+        class="p-button-outlined"
+        [disabled]="historyLoading"
+        (click)="loadMovementHistory(historyProduct)"
+      ></button>
+    }
+  </ng-template>
+</p-dialog>

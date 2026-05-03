@@ -1,0 +1,159 @@
+<p-toast position="top-center" />
+
+<div class="app-layout">
+  <aside class="sidebar glass-panel">
+    <div class="brand">
+      <div class="brand-mark">
+        <i class="pi pi-box"></i>
+      </div>
+      <div class="brand-text">
+        <span class="brand-title">Stok Yönetim Sistemi</span>
+        <span class="brand-sub">Stok paneli</span>
+      </div>
+    </div>
+    <nav class="nav">
+      @for (l of links; track l.path) {
+        <a
+          [routerLink]="l.path"
+          routerLinkActive="nav-item--active"
+          [routerLinkActiveOptions]="{ exact: l.path === '/dashboard' }"
+          class="nav-item"
+        >
+          <i [class]="l.icon + ' nav-icon'"></i>
+          <span>{{ l.label }}</span>
+        </a>
+      }
+    </nav>
+    <div class="sidebar-foot">
+      <button
+        pButton
+        type="button"
+        label="Çıkış"
+        icon="pi pi-sign-out"
+        class="p-button-outlined logout-btn"
+        (click)="logout()"
+      ></button>
+    </div>
+  </aside>
+  <div class="layout-main">
+    <header class="topbar glass-panel">
+      <p-dropdown
+        [options]="moduleShortcuts"
+        [(ngModel)]="jumpSelection"
+        optionLabel="label"
+        optionValue="value"
+        placeholder="Modül"
+        [showClear]="true"
+        styleClass="topbar-dropdown"
+        (onChange)="onModuleJump($event)"
+      />
+      <div class="search-wrap">
+        <i class="pi pi-search search-ico"></i>
+        <input
+          pInputText
+          type="text"
+          class="topbar-search"
+          placeholder="Ad veya barkod no… Enter / Ara"
+          [(ngModel)]="globalSearch"
+          (keyup.enter)="runGlobalSearch()"
+        />
+        <button
+          pButton
+          type="button"
+          icon="pi pi-search"
+          class="p-button-text topbar-search-btn"
+          aria-label="Ara"
+          title="Ürün listesinde ara"
+          (click)="runGlobalSearch()"
+        ></button>
+      </div>
+      <span class="topbar-spacer"></span>
+      <button
+        pButton
+        type="button"
+        icon="pi pi-envelope"
+        class="p-button-rounded p-button-text topbar-icon"
+        aria-label="Mesajlar"
+        pBadge
+        [value]="desk.unreadMessageCount()"
+        [badgeDisabled]="desk.unreadMessageCount() === 0"
+        severity="danger"
+        (click)="msgPop.toggle($event)"
+      ></button>
+      <button
+        pButton
+        type="button"
+        icon="pi pi-bell"
+        class="p-button-rounded p-button-text topbar-icon"
+        aria-label="Bildirimler"
+        pBadge
+        [value]="desk.unreadNotificationCount()"
+        [badgeDisabled]="desk.unreadNotificationCount() === 0"
+        severity="danger"
+        (click)="notifPop.toggle($event)"
+      ></button>
+      <a routerLink="/profile" class="user-avatar" [title]="userProfile.displayName()" [attr.aria-label]="'Profil: ' + userProfile.displayName()">
+        @if (userProfile.avatarUrl(); as av) {
+          <img [src]="av" alt="" />
+        } @else {
+          <i class="pi pi-user"></i>
+        }
+      </a>
+    </header>
+    <main class="content">
+      <router-outlet />
+    </main>
+  </div>
+</div>
+
+<p-popover #msgPop [dismissable]="true" styleClass="desk-pop">
+  <div class="desk-pop__head">
+    <strong>Mesajlar</strong>
+    <button
+      pButton
+      type="button"
+      label="Tümünü okundu işaretle"
+      class="p-button-text p-button-sm desk-pop__action"
+      (click)="markAllMsgs(msgPop)"
+    ></button>
+  </div>
+  <div class="desk-pop__body">
+    @if (desk.messages().length === 0) {
+      <p class="desk-empty">Henüz mesaj yok.</p>
+    } @else {
+      @for (m of desk.messages(); track m.id) {
+        <button type="button" class="desk-item" [class.desk-item--unread]="!m.read" (click)="openDeskItem(m, 'msg', msgPop)">
+          <span class="desk-item__title">{{ m.title }}</span>
+          <span class="desk-item__detail">{{ m.detail }}</span>
+          <span class="desk-item__time">{{ m.time | date: 'short' }}</span>
+        </button>
+      }
+    }
+  </div>
+</p-popover>
+
+<p-popover #notifPop [dismissable]="true" styleClass="desk-pop">
+  <div class="desk-pop__head">
+    <strong>Bildirimler</strong>
+    <button
+      pButton
+      type="button"
+      label="Tümünü okundu işaretle"
+      class="p-button-text p-button-sm desk-pop__action"
+      (click)="markAllNotifs(notifPop)"
+    ></button>
+  </div>
+  <div class="desk-pop__body">
+    @if (desk.notifications().length === 0) {
+      <p class="desk-empty">Henüz bildirim yok.</p>
+    } @else {
+      @for (n of desk.notifications(); track n.id) {
+        <button type="button" class="desk-item" [class.desk-item--unread]="!n.read" (click)="openDeskItem(n, 'notif', notifPop)">
+          <span class="desk-item__title">{{ n.title }}</span>
+          <span class="desk-item__detail">{{ n.detail }}</span>
+          <span class="desk-item__time">{{ n.time | date: 'short' }}</span>
+        </button>
+      }
+    }
+  </div>
+</p-popover>

@@ -1,0 +1,68 @@
+<div class="profile-page">
+  <div class="profile-page__head">
+    <a routerLink="/dashboard" class="profile-back"><i class="pi pi-arrow-left"></i> Panele dön</a>
+    <h1 class="profile-page__title">Profil ve hesap</h1>
+    <p class="profile-page__lead">
+      Ad, e-posta ve profil fotoğrafını güncelleyin. Giriş şifresini değiştirmek için önce mevcut şifrenizi, sonra yeni şifreyi yazın.
+    </p>
+  </div>
+
+  <p-card styleClass="profile-card">
+    <div class="profile-grid">
+      <div class="profile-avatar-block">
+        <div class="profile-avatar" [class.profile-avatar--empty]="!avatarPreview">
+          @if (avatarPreview) {
+            <img [src]="avatarPreview" alt="" />
+          } @else {
+            <i class="pi pi-user"></i>
+          }
+        </div>
+        <input #fileInp type="file" accept="image/*" class="profile-file" (change)="onAvatarFile($event)" />
+        <button pButton type="button" label="Resim seç" icon="pi pi-image" class="p-button-outlined" (click)="fileInp.click()"></button>
+        @if (avatarPreview) {
+          <button pButton type="button" label="Kaldır" icon="pi pi-times" class="p-button-text" severity="danger" (click)="clearAvatar()"></button>
+        }
+      </div>
+
+      <div class="profile-fields">
+        <label class="fld">
+          <span class="fld__label">İsim</span>
+          <input pInputText class="w-full" [(ngModel)]="displayName" autocomplete="name" />
+        </label>
+        <label class="fld">
+          <span class="fld__label">E-posta</span>
+          <input pInputText type="email" class="w-full" [(ngModel)]="email" autocomplete="email" />
+        </label>
+        <label class="fld">
+          <span class="fld__label">Mevcut giriş şifresi</span>
+          <p-password
+            [(ngModel)]="currentPassword"
+            name="curPwd"
+            [feedback]="false"
+            [toggleMask]="true"
+            styleClass="w-full profile-pwd"
+            inputStyleClass="w-full"
+            autocomplete="current-password"
+            placeholder="Yalnızca şifre değiştirirken"
+          />
+        </label>
+        <label class="fld">
+          <span class="fld__label">Yeni şifre</span>
+          <p-password
+            [(ngModel)]="password"
+            name="newPwd"
+            [feedback]="false"
+            [toggleMask]="true"
+            styleClass="w-full profile-pwd"
+            inputStyleClass="w-full"
+            autocomplete="new-password"
+            placeholder="Boş bırakırsanız şifre değişmez"
+          />
+        </label>
+        <div class="profile-actions">
+          <button pButton type="button" label="Kaydet" icon="pi pi-check" (click)="save()"></button>
+        </div>
+      </div>
+    </div>
+  </p-card>
+</div>

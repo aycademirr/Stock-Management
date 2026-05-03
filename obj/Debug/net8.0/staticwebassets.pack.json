@@ -1,0 +1,1749 @@
+{
+  "Files": [
+    {
+      "Id": "C:\\Users\\Microsoft\\Desktop\\StockManagementAPI\\wwwroot\\admin-hero-warehouse.png",
+      "PackagePath": "staticwebassets\\admin-hero-warehouse.png"
+    },
+    {
+      "Id": "C:\\Users\\Microsoft\\Desktop\\StockManagementAPI\\wwwroot\\admin-login.component.css.map",
+      "PackagePath": "staticwebassets\\admin-login.component.css.map"
+    },
+    {
+      "Id": "C:\\Users\\Microsoft\\Desktop\\StockManagementAPI\\wwwroot\\assets\\product-placeholder.svg",
+      "PackagePath": "staticwebassets\\assets\\product-placeholder.svg"
+    },
+    {
+      "Id": "C:\\Users\\Microsoft\\Desktop\\StockManagementAPI\\wwwroot\\assets\\products\\Laptop.jpg",
+      "PackagePath": "staticwebassets\\assets\\products\\Laptop.jpg"
+    },
+    {
+      "Id": "C:\\Users\\Microsoft\\Desktop\\StockManagementAPI\\wwwroot\\assets\\products\\bilgisayar.jfif",
+      "PackagePath": "staticwebassets\\assets\\products\\bilgisayar.jfif"
+    },
+    {
+      "Id": "C:\\Users\\Microsoft\\Desktop\\StockManagementAPI\\wwwroot\\assets\\products\\bilgisayar.jpg",
+      "PackagePath": "staticwebassets\\assets\\products\\bilgisayar.jpg"
+    },
+    {
+      "Id": "C:\\Users\\Microsoft\\Desktop\\StockManagementAPI\\wwwroot\\assets\\products\\canta.jfif",
+      "PackagePath": "staticwebassets\\assets\\products\\canta.jfif"
+    },
+    {
+      "Id": "C:\\Users\\Microsoft\\Desktop\\StockManagementAPI\\wwwroot\\assets\\products\\canta.jpg",
+      "PackagePath": "staticwebassets\\assets\\products\\canta.jpg"
+    },
+    {
+      "Id": "C:\\Users\\Microsoft\\Desktop\\StockManagementAPI\\wwwroot\\assets\\products\\cikolata.jfif",
+      "PackagePath": "staticwebassets\\assets\\products\\cikolata.jfif"
+    },
+    {
+      "Id": "C:\\Users\\Microsoft\\Desktop\\StockManagementAPI\\wwwroot\\assets\\products\\cikolata.jpg",
+      "PackagePath": "staticwebassets\\assets\\products\\cikolata.jpg"
+    },
+    {
+      "Id": "C:\\Users\\Microsoft\\Desktop\\StockManagementAPI\\wwwroot\\assets\\products\\defter.jfif",
+      "PackagePath": "staticwebassets\\assets\\products\\defter.jfif"
+    },
+    {
+      "Id": "C:\\Users\\Microsoft\\Desktop\\StockManagementAPI\\wwwroot\\assets\\products\\defter.jpg",
+      "PackagePath": "staticwebassets\\assets\\products\\defter.jpg"
+    },
+    {
+      "Id": "C:\\Users\\Microsoft\\Desktop\\StockManagementAPI\\wwwroot\\assets\\products\\ekmek.jfif",
+      "PackagePath": "staticwebassets\\assets\\products\\ekmek.jfif"
+    },
+    {
+      "Id": "C:\\Users\\Microsoft\\Desktop\\StockManagementAPI\\wwwroot\\assets\\products\\ekmek.jpg",
+      "PackagePath": "staticwebassets\\assets\\products\\ekmek.jpg"
+    },
+    {
+      "Id": "C:\\Users\\Microsoft\\Desktop\\StockManagementAPI\\wwwroot\\assets\\products\\elma.jfif",
+      "PackagePath": "staticwebassets\\assets\\products\\elma.jfif"
+    },
+    {
+      "Id": "C:\\Users\\Microsoft\\Desktop\\StockManagementAPI\\wwwroot\\assets\\products\\elma.jpg",
+      "PackagePath": "staticwebassets\\assets\\products\\elma.jpg"
+    },
+    {
+      "Id": "C:\\Users\\Microsoft\\Desktop\\StockManagementAPI\\wwwroot\\assets\\products\\etek.jfif",
+      "PackagePath": "staticwebassets\\assets\\products\\etek.jfif"
+    },
+    {
+      "Id": "C:\\Users\\Microsoft\\Desktop\\StockManagementAPI\\wwwroot\\assets\\products\\etek.jpg",
+      "PackagePath": "staticwebassets\\assets\\products\\etek.jpg"
+    },
+    {
+      "Id": "C:\\Users\\Microsoft\\Desktop\\StockManagementAPI\\wwwroot\\assets\\products\\hali.jfif",
+      "PackagePath": "staticwebassets\\assets\\products\\hali.jfif"
+    },
+    {
+      "Id": "C:\\Users\\Microsoft\\Desktop\\StockManagementAPI\\wwwroot\\assets\\products\\hali.jpg",
+      "PackagePath": "staticwebassets\\assets\\products\\hali.jpg"
+    },
+    {
+      "Id": "C:\\Users\\Microsoft\\Desktop\\StockManagementAPI\\wwwroot\\assets\\products\\halı.jfif",
+      "PackagePath": "staticwebassets\\assets\\products\\halı.jfif"
+    },
+    {
+      "Id": "C:\\Users\\Microsoft\\Desktop\\StockManagementAPI\\wwwroot\\assets\\products\\kalem.jfif",
+      "PackagePath": "staticwebassets\\assets\\products\\kalem.jfif"
+    },
+    {
+      "Id": "C:\\Users\\Microsoft\\Desktop\\StockManagementAPI\\wwwroot\\assets\\products\\kalem.jpg",
+      "PackagePath": "staticwebassets\\assets\\products\\kalem.jpg"
+    },
+    {
+      "Id": "C:\\Users\\Microsoft\\Desktop\\StockManagementAPI\\wwwroot\\assets\\products\\krem.jfif",
+      "PackagePath": "staticwebassets\\assets\\products\\krem.jfif"
+    },
+    {
+      "Id": "C:\\Users\\Microsoft\\Desktop\\StockManagementAPI\\wwwroot\\assets\\products\\krem.jpg",
+      "PackagePath": "staticwebassets\\assets\\products\\krem.jpg"
+    },
+    {
+      "Id": "C:\\Users\\Microsoft\\Desktop\\StockManagementAPI\\wwwroot\\assets\\products\\kulaklik.jfif",
+      "PackagePath": "staticwebassets\\assets\\products\\kulaklik.jfif"
+    },
+    {
+      "Id": "C:\\Users\\Microsoft\\Desktop\\StockManagementAPI\\wwwroot\\assets\\products\\kulaklik.jpg",
+      "PackagePath": "staticwebassets\\assets\\products\\kulaklik.jpg"
+    },
+    {
+      "Id": "C:\\Users\\Microsoft\\Desktop\\StockManagementAPI\\wwwroot\\assets\\products\\kulaklık.jfif",
+      "PackagePath": "staticwebassets\\assets\\products\\kulaklık.jfif"
+    },
+    {
+      "Id": "C:\\Users\\Microsoft\\Desktop\\StockManagementAPI\\wwwroot\\assets\\products\\lamba.jfif",
+      "PackagePath": "staticwebassets\\assets\\products\\lamba.jfif"
+    },
+    {
+      "Id": "C:\\Users\\Microsoft\\Desktop\\StockManagementAPI\\wwwroot\\assets\\products\\lamba.jpg",
+      "PackagePath": "staticwebassets\\assets\\products\\lamba.jpg"
+    },
+    {
+      "Id": "C:\\Users\\Microsoft\\Desktop\\StockManagementAPI\\wwwroot\\assets\\products\\masa.jfif",
+      "PackagePath": "staticwebassets\\assets\\products\\masa.jfif"
+    },
+    {
+      "Id": "C:\\Users\\Microsoft\\Desktop\\StockManagementAPI\\wwwroot\\assets\\products\\masa.jpg",
+      "PackagePath": "staticwebassets\\assets\\products\\masa.jpg"
+    },
+    {
+      "Id": "C:\\Users\\Microsoft\\Desktop\\StockManagementAPI\\wwwroot\\assets\\products\\mont.jfif",
+      "PackagePath": "staticwebassets\\assets\\products\\mont.jfif"
+    },
+    {
+      "Id": "C:\\Users\\Microsoft\\Desktop\\StockManagementAPI\\wwwroot\\assets\\products\\mont.jpg",
+      "PackagePath": "staticwebassets\\assets\\products\\mont.jpg"
+    },
+    {
+      "Id": "C:\\Users\\Microsoft\\Desktop\\StockManagementAPI\\wwwroot\\assets\\products\\pantolon.jfif",
+      "PackagePath": "staticwebassets\\assets\\products\\pantolon.jfif"
+    },
+    {
+      "Id": "C:\\Users\\Microsoft\\Desktop\\StockManagementAPI\\wwwroot\\assets\\products\\pantolon.jpg",
+      "PackagePath": "staticwebassets\\assets\\products\\pantolon.jpg"
+    },
+    {
+      "Id": "C:\\Users\\Microsoft\\Desktop\\StockManagementAPI\\wwwroot\\assets\\products\\parfum.jfif",
+      "PackagePath": "staticwebassets\\assets\\products\\parfum.jfif"
+    },
+    {
+      "Id": "C:\\Users\\Microsoft\\Desktop\\StockManagementAPI\\wwwroot\\assets\\products\\parfum.jpg",
+      "PackagePath": "staticwebassets\\assets\\products\\parfum.jpg"
+    },
+    {
+      "Id": "C:\\Users\\Microsoft\\Desktop\\StockManagementAPI\\wwwroot\\assets\\products\\parfüm.jfif",
+      "PackagePath": "staticwebassets\\assets\\products\\parfüm.jfif"
+    },
+    {
+      "Id": "C:\\Users\\Microsoft\\Desktop\\StockManagementAPI\\wwwroot\\assets\\products\\powerbank.jfif",
+      "PackagePath": "staticwebassets\\assets\\products\\powerbank.jfif"
+    },
+    {
+      "Id": "C:\\Users\\Microsoft\\Desktop\\StockManagementAPI\\wwwroot\\assets\\products\\powerbank.jpg",
+      "PackagePath": "staticwebassets\\assets\\products\\powerbank.jpg"
+    },
+    {
+      "Id": "C:\\Users\\Microsoft\\Desktop\\StockManagementAPI\\wwwroot\\assets\\products\\sampuan.jfif",
+      "PackagePath": "staticwebassets\\assets\\products\\sampuan.jfif"
+    },
+    {
+      "Id": "C:\\Users\\Microsoft\\Desktop\\StockManagementAPI\\wwwroot\\assets\\products\\sampuan.jpg",
+      "PackagePath": "staticwebassets\\assets\\products\\sampuan.jpg"
+    },
+    {
+      "Id": "C:\\Users\\Microsoft\\Desktop\\StockManagementAPI\\wwwroot\\assets\\products\\sandalye.jfif",
+      "PackagePath": "staticwebassets\\assets\\products\\sandalye.jfif"
+    },
+    {
+      "Id": "C:\\Users\\Microsoft\\Desktop\\StockManagementAPI\\wwwroot\\assets\\products\\sandalye.jpg",
+      "PackagePath": "staticwebassets\\assets\\products\\sandalye.jpg"
+    },
+    {
+      "Id": "C:\\Users\\Microsoft\\Desktop\\StockManagementAPI\\wwwroot\\assets\\products\\silgi.jpg",
+      "PackagePath": "staticwebassets\\assets\\products\\silgi.jpg"
+    },
+    {
+      "Id": "C:\\Users\\Microsoft\\Desktop\\StockManagementAPI\\wwwroot\\assets\\products\\silgi.png",
+      "PackagePath": "staticwebassets\\assets\\products\\silgi.png"
+    },
+    {
+      "Id": "C:\\Users\\Microsoft\\Desktop\\StockManagementAPI\\wwwroot\\assets\\products\\sut.jfif",
+      "PackagePath": "staticwebassets\\assets\\products\\sut.jfif"
+    },
+    {
+      "Id": "C:\\Users\\Microsoft\\Desktop\\StockManagementAPI\\wwwroot\\assets\\products\\sut.jpg",
+      "PackagePath": "staticwebassets\\assets\\products\\sut.jpg"
+    },
+    {
+      "Id": "C:\\Users\\Microsoft\\Desktop\\StockManagementAPI\\wwwroot\\assets\\products\\süt.jfif",
+      "PackagePath": "staticwebassets\\assets\\products\\süt.jfif"
+    },
+    {
+      "Id": "C:\\Users\\Microsoft\\Desktop\\StockManagementAPI\\wwwroot\\assets\\products\\telefon.jfif",
+      "PackagePath": "staticwebassets\\assets\\products\\telefon.jfif"
+    },
+    {
+      "Id": "C:\\Users\\Microsoft\\Desktop\\StockManagementAPI\\wwwroot\\assets\\products\\telefon.jpg",
+      "PackagePath": "staticwebassets\\assets\\products\\telefon.jpg"
+    },
+    {
+      "Id": "C:\\Users\\Microsoft\\Desktop\\StockManagementAPI\\wwwroot\\assets\\products\\tisort.jfif",
+      "PackagePath": "staticwebassets\\assets\\products\\tisort.jfif"
+    },
+    {
+      "Id": "C:\\Users\\Microsoft\\Desktop\\StockManagementAPI\\wwwroot\\assets\\products\\tisort.jpg",
+      "PackagePath": "staticwebassets\\assets\\products\\tisort.jpg"
+    },
+    {
+      "Id": "C:\\Users\\Microsoft\\Desktop\\StockManagementAPI\\wwwroot\\assets\\products\\tişört.jfif",
+      "PackagePath": "staticwebassets\\assets\\products\\tişört.jfif"
+    },
+    {
+      "Id": "C:\\Users\\Microsoft\\Desktop\\StockManagementAPI\\wwwroot\\assets\\products\\çanta.jfif",
+      "PackagePath": "staticwebassets\\assets\\products\\çanta.jfif"
+    },
+    {
+      "Id": "C:\\Users\\Microsoft\\Desktop\\StockManagementAPI\\wwwroot\\assets\\products\\çikolata.jfif",
+      "PackagePath": "staticwebassets\\assets\\products\\çikolata.jfif"
+    },
+    {
+      "Id": "C:\\Users\\Microsoft\\Desktop\\StockManagementAPI\\wwwroot\\assets\\products\\şampuan.jfif",
+      "PackagePath": "staticwebassets\\assets\\products\\şampuan.jfif"
+    },
+    {
+      "Id": "C:\\Users\\Microsoft\\Desktop\\StockManagementAPI\\wwwroot\\categories.component.css.map",
+      "PackagePath": "staticwebassets\\categories.component.css.map"
+    },
+    {
+      "Id": "C:\\Users\\Microsoft\\Desktop\\StockManagementAPI\\wwwroot\\chunk-25Z37XVP.js",
+      "PackagePath": "staticwebassets\\chunk-25Z37XVP.js"
+    },
+    {
+      "Id": "C:\\Users\\Microsoft\\Desktop\\StockManagementAPI\\wwwroot\\chunk-26XH42WP.js",
+      "PackagePath": "staticwebassets\\chunk-26XH42WP.js"
+    },
+    {
+      "Id": "C:\\Users\\Microsoft\\Desktop\\StockManagementAPI\\wwwroot\\chunk-26XH42WP.js.map",
+      "PackagePath": "staticwebassets\\chunk-26XH42WP.js.map"
+    },
+    {
+      "Id": "C:\\Users\\Microsoft\\Desktop\\StockManagementAPI\\wwwroot\\chunk-2DTB4NNY.js",
+      "PackagePath": "staticwebassets\\chunk-2DTB4NNY.js"
+    },
+    {
+      "Id": "C:\\Users\\Microsoft\\Desktop\\StockManagementAPI\\wwwroot\\chunk-2H5BQWDE.js",
+      "PackagePath": "staticwebassets\\chunk-2H5BQWDE.js"
+    },
+    {
+      "Id": "C:\\Users\\Microsoft\\Desktop\\StockManagementAPI\\wwwroot\\chunk-2MG5DKNN.js",
+      "PackagePath": "staticwebassets\\chunk-2MG5DKNN.js"
+    },
+    {
+      "Id": "C:\\Users\\Microsoft\\Desktop\\StockManagementAPI\\wwwroot\\chunk-2MRO6UVT.js",
+      "PackagePath": "staticwebassets\\chunk-2MRO6UVT.js"
+    },
+    {
+      "Id": "C:\\Users\\Microsoft\\Desktop\\StockManagementAPI\\wwwroot\\chunk-2TBUKIVW.js",
+      "PackagePath": "staticwebassets\\chunk-2TBUKIVW.js"
+    },
+    {
+      "Id": "C:\\Users\\Microsoft\\Desktop\\StockManagementAPI\\wwwroot\\chunk-2TBUKIVW.js.map",
+      "PackagePath": "staticwebassets\\chunk-2TBUKIVW.js.map"
+    },
+    {
+      "Id": "C:\\Users\\Microsoft\\Desktop\\StockManagementAPI\\wwwroot\\chunk-3NP5HZMC.js",
+      "PackagePath": "staticwebassets\\chunk-3NP5HZMC.js"
+    },
+    {
+      "Id": "C:\\Users\\Microsoft\\Desktop\\StockManagementAPI\\wwwroot\\chunk-3NP5HZMC.js.map",
+      "PackagePath": "staticwebassets\\chunk-3NP5HZMC.js.map"
+    },
+    {
+      "Id": "C:\\Users\\Microsoft\\Desktop\\StockManagementAPI\\wwwroot\\chunk-3R5G3I6P.js",
+      "PackagePath": "staticwebassets\\chunk-3R5G3I6P.js"
+    },
+    {
+      "Id": "C:\\Users\\Microsoft\\Desktop\\StockManagementAPI\\wwwroot\\chunk-3R5G3I6P.js.map",
+      "PackagePath": "staticwebassets\\chunk-3R5G3I6P.js.map"
+    },
+    {
+      "Id": "C:\\Users\\Microsoft\\Desktop\\StockManagementAPI\\wwwroot\\chunk-3WJW5W2N.js",
+      "PackagePath": "staticwebassets\\chunk-3WJW5W2N.js"
+    },
+    {
+      "Id": "C:\\Users\\Microsoft\\Desktop\\StockManagementAPI\\wwwroot\\chunk-4L3YDH3M.js",
+      "PackagePath": "staticwebassets\\chunk-4L3YDH3M.js"
+    },
+    {
+      "Id": "C:\\Users\\Microsoft\\Desktop\\StockManagementAPI\\wwwroot\\chunk-4OHGDEHB.js",
+      "PackagePath": "staticwebassets\\chunk-4OHGDEHB.js"
+    },
+    {
+      "Id": "C:\\Users\\Microsoft\\Desktop\\StockManagementAPI\\wwwroot\\chunk-4TW7SGMM.js",
+      "PackagePath": "staticwebassets\\chunk-4TW7SGMM.js"
+    },
+    {
+      "Id": "C:\\Users\\Microsoft\\Desktop\\StockManagementAPI\\wwwroot\\chunk-4XFI2XZR.js",
+      "PackagePath": "staticwebassets\\chunk-4XFI2XZR.js"
+    },
+    {
+      "Id": "C:\\Users\\Microsoft\\Desktop\\StockManagementAPI\\wwwroot\\chunk-53OUV6ST.js",
+      "PackagePath": "staticwebassets\\chunk-53OUV6ST.js"
+    },
+    {
+      "Id": "C:\\Users\\Microsoft\\Desktop\\StockManagementAPI\\wwwroot\\chunk-55QKTG4C.js",
+      "PackagePath": "staticwebassets\\chunk-55QKTG4C.js"
+    },
+    {
+      "Id": "C:\\Users\\Microsoft\\Desktop\\StockManagementAPI\\wwwroot\\chunk-55QKTG4C.js.map",
+      "PackagePath": "staticwebassets\\chunk-55QKTG4C.js.map"
+    },
+    {
+      "Id": "C:\\Users\\Microsoft\\Desktop\\StockManagementAPI\\wwwroot\\chunk-5CVTQLUI.js",
+      "PackagePath": "staticwebassets\\chunk-5CVTQLUI.js"
+    },
+    {
+      "Id": "C:\\Users\\Microsoft\\Desktop\\StockManagementAPI\\wwwroot\\chunk-5CVTQLUI.js.map",
+      "PackagePath": "staticwebassets\\chunk-5CVTQLUI.js.map"
+    },
+    {
+      "Id": "C:\\Users\\Microsoft\\Desktop\\StockManagementAPI\\wwwroot\\chunk-5DZ6LE4Q.js",
+      "PackagePath": "staticwebassets\\chunk-5DZ6LE4Q.js"
+    },
+    {
+      "Id": "C:\\Users\\Microsoft\\Desktop\\StockManagementAPI\\wwwroot\\chunk-5IFRGDKY.js",
+      "PackagePath": "staticwebassets\\chunk-5IFRGDKY.js"
+    },
+    {
+      "Id": "C:\\Users\\Microsoft\\Desktop\\StockManagementAPI\\wwwroot\\chunk-5IFRGDKY.js.map",
+      "PackagePath": "staticwebassets\\chunk-5IFRGDKY.js.map"
+    },
+    {
+      "Id": "C:\\Users\\Microsoft\\Desktop\\StockManagementAPI\\wwwroot\\chunk-5JBGMHOG.js",
+      "PackagePath": "staticwebassets\\chunk-5JBGMHOG.js"
+    },
+    {
+      "Id": "C:\\Users\\Microsoft\\Desktop\\StockManagementAPI\\wwwroot\\chunk-5JBGMHOG.js.map",
+      "PackagePath": "staticwebassets\\chunk-5JBGMHOG.js.map"
+    },
+    {
+      "Id": "C:\\Users\\Microsoft\\Desktop\\StockManagementAPI\\wwwroot\\chunk-5NOGCOHB.js",
+      "PackagePath": "staticwebassets\\chunk-5NOGCOHB.js"
+    },
+    {
+      "Id": "C:\\Users\\Microsoft\\Desktop\\StockManagementAPI\\wwwroot\\chunk-5NOGCOHB.js.map",
+      "PackagePath": "staticwebassets\\chunk-5NOGCOHB.js.map"
+    },
+    {
+      "Id": "C:\\Users\\Microsoft\\Desktop\\StockManagementAPI\\wwwroot\\chunk-5TV7NIGO.js",
+      "PackagePath": "staticwebassets\\chunk-5TV7NIGO.js"
+    },
+    {
+      "Id": "C:\\Users\\Microsoft\\Desktop\\StockManagementAPI\\wwwroot\\chunk-5XJGTIKT.js",
+      "PackagePath": "staticwebassets\\chunk-5XJGTIKT.js"
+    },
+    {
+      "Id": "C:\\Users\\Microsoft\\Desktop\\StockManagementAPI\\wwwroot\\chunk-5XJGTIKT.js.map",
+      "PackagePath": "staticwebassets\\chunk-5XJGTIKT.js.map"
+    },
+    {
+      "Id": "C:\\Users\\Microsoft\\Desktop\\StockManagementAPI\\wwwroot\\chunk-6CNWZMDS.js",
+      "PackagePath": "staticwebassets\\chunk-6CNWZMDS.js"
+    },
+    {
+      "Id": "C:\\Users\\Microsoft\\Desktop\\StockManagementAPI\\wwwroot\\chunk-6CNWZMDS.js.map",
+      "PackagePath": "staticwebassets\\chunk-6CNWZMDS.js.map"
+    },
+    {
+      "Id": "C:\\Users\\Microsoft\\Desktop\\StockManagementAPI\\wwwroot\\chunk-6DSJWVTE.js",
+      "PackagePath": "staticwebassets\\chunk-6DSJWVTE.js"
+    },
+    {
+      "Id": "C:\\Users\\Microsoft\\Desktop\\StockManagementAPI\\wwwroot\\chunk-6DSJWVTE.js.map",
+      "PackagePath": "staticwebassets\\chunk-6DSJWVTE.js.map"
+    },
+    {
+      "Id": "C:\\Users\\Microsoft\\Desktop\\StockManagementAPI\\wwwroot\\chunk-6EJSRA7J.js",
+      "PackagePath": "staticwebassets\\chunk-6EJSRA7J.js"
+    },
+    {
+      "Id": "C:\\Users\\Microsoft\\Desktop\\StockManagementAPI\\wwwroot\\chunk-6EJSRA7J.js.map",
+      "PackagePath": "staticwebassets\\chunk-6EJSRA7J.js.map"
+    },
+    {
+      "Id": "C:\\Users\\Microsoft\\Desktop\\StockManagementAPI\\wwwroot\\chunk-6TIR6MPM.js",
+      "PackagePath": "staticwebassets\\chunk-6TIR6MPM.js"
+    },
+    {
+      "Id": "C:\\Users\\Microsoft\\Desktop\\StockManagementAPI\\wwwroot\\chunk-6TIR6MPM.js.map",
+      "PackagePath": "staticwebassets\\chunk-6TIR6MPM.js.map"
+    },
+    {
+      "Id": "C:\\Users\\Microsoft\\Desktop\\StockManagementAPI\\wwwroot\\chunk-72GQ2R2E.js",
+      "PackagePath": "staticwebassets\\chunk-72GQ2R2E.js"
+    },
+    {
+      "Id": "C:\\Users\\Microsoft\\Desktop\\StockManagementAPI\\wwwroot\\chunk-73U2JKVX.js",
+      "PackagePath": "staticwebassets\\chunk-73U2JKVX.js"
+    },
+    {
+      "Id": "C:\\Users\\Microsoft\\Desktop\\StockManagementAPI\\wwwroot\\chunk-73U2JKVX.js.map",
+      "PackagePath": "staticwebassets\\chunk-73U2JKVX.js.map"
+    },
+    {
+      "Id": "C:\\Users\\Microsoft\\Desktop\\StockManagementAPI\\wwwroot\\chunk-76NC3G22.js",
+      "PackagePath": "staticwebassets\\chunk-76NC3G22.js"
+    },
+    {
+      "Id": "C:\\Users\\Microsoft\\Desktop\\StockManagementAPI\\wwwroot\\chunk-76NC3G22.js.map",
+      "PackagePath": "staticwebassets\\chunk-76NC3G22.js.map"
+    },
+    {
+      "Id": "C:\\Users\\Microsoft\\Desktop\\StockManagementAPI\\wwwroot\\chunk-7BOIAADF.js",
+      "PackagePath": "staticwebassets\\chunk-7BOIAADF.js"
+    },
+    {
+      "Id": "C:\\Users\\Microsoft\\Desktop\\StockManagementAPI\\wwwroot\\chunk-7BOIAADF.js.map",
+      "PackagePath": "staticwebassets\\chunk-7BOIAADF.js.map"
+    },
+    {
+      "Id": "C:\\Users\\Microsoft\\Desktop\\StockManagementAPI\\wwwroot\\chunk-7FBVUHL7.js",
+      "PackagePath": "staticwebassets\\chunk-7FBVUHL7.js"
+    },
+    {
+      "Id": "C:\\Users\\Microsoft\\Desktop\\StockManagementAPI\\wwwroot\\chunk-7VYT32SG.js",
+      "PackagePath": "staticwebassets\\chunk-7VYT32SG.js"
+    },
+    {
+      "Id": "C:\\Users\\Microsoft\\Desktop\\StockManagementAPI\\wwwroot\\chunk-7VYT32SG.js.map",
+      "PackagePath": "staticwebassets\\chunk-7VYT32SG.js.map"
+    },
+    {
+      "Id": "C:\\Users\\Microsoft\\Desktop\\StockManagementAPI\\wwwroot\\chunk-AQCG4EH7.js",
+      "PackagePath": "staticwebassets\\chunk-AQCG4EH7.js"
+    },
+    {
+      "Id": "C:\\Users\\Microsoft\\Desktop\\StockManagementAPI\\wwwroot\\chunk-AQCG4EH7.js.map",
+      "PackagePath": "staticwebassets\\chunk-AQCG4EH7.js.map"
+    },
+    {
+      "Id": "C:\\Users\\Microsoft\\Desktop\\StockManagementAPI\\wwwroot\\chunk-AYHQL4TI.js",
+      "PackagePath": "staticwebassets\\chunk-AYHQL4TI.js"
+    },
+    {
+      "Id": "C:\\Users\\Microsoft\\Desktop\\StockManagementAPI\\wwwroot\\chunk-B3TSSQ7J.js",
+      "PackagePath": "staticwebassets\\chunk-B3TSSQ7J.js"
+    },
+    {
+      "Id": "C:\\Users\\Microsoft\\Desktop\\StockManagementAPI\\wwwroot\\chunk-B3TSSQ7J.js.map",
+      "PackagePath": "staticwebassets\\chunk-B3TSSQ7J.js.map"
+    },
+    {
+      "Id": "C:\\Users\\Microsoft\\Desktop\\StockManagementAPI\\wwwroot\\chunk-B5QAEOQ2.js",
+      "PackagePath": "staticwebassets\\chunk-B5QAEOQ2.js"
+    },
+    {
+      "Id": "C:\\Users\\Microsoft\\Desktop\\StockManagementAPI\\wwwroot\\chunk-B7O2LYZG.js",
+      "PackagePath": "staticwebassets\\chunk-B7O2LYZG.js"
+    },
+    {
+      "Id": "C:\\Users\\Microsoft\\Desktop\\StockManagementAPI\\wwwroot\\chunk-B7O2LYZG.js.map",
+      "PackagePath": "staticwebassets\\chunk-B7O2LYZG.js.map"
+    },
+    {
+      "Id": "C:\\Users\\Microsoft\\Desktop\\StockManagementAPI\\wwwroot\\chunk-BD2IFYDU.js",
+      "PackagePath": "staticwebassets\\chunk-BD2IFYDU.js"
+    },
+    {
+      "Id": "C:\\Users\\Microsoft\\Desktop\\StockManagementAPI\\wwwroot\\chunk-BD2IFYDU.js.map",
+      "PackagePath": "staticwebassets\\chunk-BD2IFYDU.js.map"
+    },
+    {
+      "Id": "C:\\Users\\Microsoft\\Desktop\\StockManagementAPI\\wwwroot\\chunk-BJAQZXZV.js",
+      "PackagePath": "staticwebassets\\chunk-BJAQZXZV.js"
+    },
+    {
+      "Id": "C:\\Users\\Microsoft\\Desktop\\StockManagementAPI\\wwwroot\\chunk-BJAQZXZV.js.map",
+      "PackagePath": "staticwebassets\\chunk-BJAQZXZV.js.map"
+    },
+    {
+      "Id": "C:\\Users\\Microsoft\\Desktop\\StockManagementAPI\\wwwroot\\chunk-BN2EKCM3.js",
+      "PackagePath": "staticwebassets\\chunk-BN2EKCM3.js"
+    },
+    {
+      "Id": "C:\\Users\\Microsoft\\Desktop\\StockManagementAPI\\wwwroot\\chunk-BN2EKCM3.js.map",
+      "PackagePath": "staticwebassets\\chunk-BN2EKCM3.js.map"
+    },
+    {
+      "Id": "C:\\Users\\Microsoft\\Desktop\\StockManagementAPI\\wwwroot\\chunk-BQ35RT5R.js",
+      "PackagePath": "staticwebassets\\chunk-BQ35RT5R.js"
+    },
+    {
+      "Id": "C:\\Users\\Microsoft\\Desktop\\StockManagementAPI\\wwwroot\\chunk-BQ35RT5R.js.map",
+      "PackagePath": "staticwebassets\\chunk-BQ35RT5R.js.map"
+    },
+    {
+      "Id": "C:\\Users\\Microsoft\\Desktop\\StockManagementAPI\\wwwroot\\chunk-BWLI4TLD.js",
+      "PackagePath": "staticwebassets\\chunk-BWLI4TLD.js"
+    },
+    {
+      "Id": "C:\\Users\\Microsoft\\Desktop\\StockManagementAPI\\wwwroot\\chunk-BWLI4TLD.js.map",
+      "PackagePath": "staticwebassets\\chunk-BWLI4TLD.js.map"
+    },
+    {
+      "Id": "C:\\Users\\Microsoft\\Desktop\\StockManagementAPI\\wwwroot\\chunk-BXTKXI6W.js",
+      "PackagePath": "staticwebassets\\chunk-BXTKXI6W.js"
+    },
+    {
+      "Id": "C:\\Users\\Microsoft\\Desktop\\StockManagementAPI\\wwwroot\\chunk-BXTKXI6W.js.map",
+      "PackagePath": "staticwebassets\\chunk-BXTKXI6W.js.map"
+    },
+    {
+      "Id": "C:\\Users\\Microsoft\\Desktop\\StockManagementAPI\\wwwroot\\chunk-CIXAQHVP.js",
+      "PackagePath": "staticwebassets\\chunk-CIXAQHVP.js"
+    },
+    {
+      "Id": "C:\\Users\\Microsoft\\Desktop\\StockManagementAPI\\wwwroot\\chunk-CIXAQHVP.js.map",
+      "PackagePath": "staticwebassets\\chunk-CIXAQHVP.js.map"
+    },
+    {
+      "Id": "C:\\Users\\Microsoft\\Desktop\\StockManagementAPI\\wwwroot\\chunk-CK4ZTFIF.js",
+      "PackagePath": "staticwebassets\\chunk-CK4ZTFIF.js"
+    },
+    {
+      "Id": "C:\\Users\\Microsoft\\Desktop\\StockManagementAPI\\wwwroot\\chunk-CK4ZTFIF.js.map",
+      "PackagePath": "staticwebassets\\chunk-CK4ZTFIF.js.map"
+    },
+    {
+      "Id": "C:\\Users\\Microsoft\\Desktop\\StockManagementAPI\\wwwroot\\chunk-CLHWTNRB.js",
+      "PackagePath": "staticwebassets\\chunk-CLHWTNRB.js"
+    },
+    {
+      "Id": "C:\\Users\\Microsoft\\Desktop\\StockManagementAPI\\wwwroot\\chunk-CLHWTNRB.js.map",
+      "PackagePath": "staticwebassets\\chunk-CLHWTNRB.js.map"
+    },
+    {
+      "Id": "C:\\Users\\Microsoft\\Desktop\\StockManagementAPI\\wwwroot\\chunk-CQEJH5MQ.js",
+      "PackagePath": "staticwebassets\\chunk-CQEJH5MQ.js"
+    },
+    {
+      "Id": "C:\\Users\\Microsoft\\Desktop\\StockManagementAPI\\wwwroot\\chunk-CVQUPT5X.js",
+      "PackagePath": "staticwebassets\\chunk-CVQUPT5X.js"
+    },
+    {
+      "Id": "C:\\Users\\Microsoft\\Desktop\\StockManagementAPI\\wwwroot\\chunk-CY3CZEEH.js",
+      "PackagePath": "staticwebassets\\chunk-CY3CZEEH.js"
+    },
+    {
+      "Id": "C:\\Users\\Microsoft\\Desktop\\StockManagementAPI\\wwwroot\\chunk-CY3CZEEH.js.map",
+      "PackagePath": "staticwebassets\\chunk-CY3CZEEH.js.map"
+    },
+    {
+      "Id": "C:\\Users\\Microsoft\\Desktop\\StockManagementAPI\\wwwroot\\chunk-CYYKLIXG.js",
+      "PackagePath": "staticwebassets\\chunk-CYYKLIXG.js"
+    },
+    {
+      "Id": "C:\\Users\\Microsoft\\Desktop\\StockManagementAPI\\wwwroot\\chunk-CYYKLIXG.js.map",
+      "PackagePath": "staticwebassets\\chunk-CYYKLIXG.js.map"
+    },
+    {
+      "Id": "C:\\Users\\Microsoft\\Desktop\\StockManagementAPI\\wwwroot\\chunk-DBQMBVWH.js",
+      "PackagePath": "staticwebassets\\chunk-DBQMBVWH.js"
+    },
+    {
+      "Id": "C:\\Users\\Microsoft\\Desktop\\StockManagementAPI\\wwwroot\\chunk-DBQMBVWH.js.map",
+      "PackagePath": "staticwebassets\\chunk-DBQMBVWH.js.map"
+    },
+    {
+      "Id": "C:\\Users\\Microsoft\\Desktop\\StockManagementAPI\\wwwroot\\chunk-DKUD4D4M.js",
+      "PackagePath": "staticwebassets\\chunk-DKUD4D4M.js"
+    },
+    {
+      "Id": "C:\\Users\\Microsoft\\Desktop\\StockManagementAPI\\wwwroot\\chunk-DKUD4D4M.js.map",
+      "PackagePath": "staticwebassets\\chunk-DKUD4D4M.js.map"
+    },
+    {
+      "Id": "C:\\Users\\Microsoft\\Desktop\\StockManagementAPI\\wwwroot\\chunk-DYUF5FGY.js",
+      "PackagePath": "staticwebassets\\chunk-DYUF5FGY.js"
+    },
+    {
+      "Id": "C:\\Users\\Microsoft\\Desktop\\StockManagementAPI\\wwwroot\\chunk-DYUF5FGY.js.map",
+      "PackagePath": "staticwebassets\\chunk-DYUF5FGY.js.map"
+    },
+    {
+      "Id": "C:\\Users\\Microsoft\\Desktop\\StockManagementAPI\\wwwroot\\chunk-E7ENKDCT.js",
+      "PackagePath": "staticwebassets\\chunk-E7ENKDCT.js"
+    },
+    {
+      "Id": "C:\\Users\\Microsoft\\Desktop\\StockManagementAPI\\wwwroot\\chunk-E7ENKDCT.js.map",
+      "PackagePath": "staticwebassets\\chunk-E7ENKDCT.js.map"
+    },
+    {
+      "Id": "C:\\Users\\Microsoft\\Desktop\\StockManagementAPI\\wwwroot\\chunk-ECGR42T6.js",
+      "PackagePath": "staticwebassets\\chunk-ECGR42T6.js"
+    },
+    {
+      "Id": "C:\\Users\\Microsoft\\Desktop\\StockManagementAPI\\wwwroot\\chunk-ECGR42T6.js.map",
+      "PackagePath": "staticwebassets\\chunk-ECGR42T6.js.map"
+    },
+    {
+      "Id": "C:\\Users\\Microsoft\\Desktop\\StockManagementAPI\\wwwroot\\chunk-EFG25XKZ.js",
+      "PackagePath": "staticwebassets\\chunk-EFG25XKZ.js"
+    },
+    {
+      "Id": "C:\\Users\\Microsoft\\Desktop\\StockManagementAPI\\wwwroot\\chunk-EFG25XKZ.js.map",
+      "PackagePath": "staticwebassets\\chunk-EFG25XKZ.js.map"
+    },
+    {
+      "Id": "C:\\Users\\Microsoft\\Desktop\\StockManagementAPI\\wwwroot\\chunk-EJBM22HP.js",
+      "PackagePath": "staticwebassets\\chunk-EJBM22HP.js"
+    },
+    {
+      "Id": "C:\\Users\\Microsoft\\Desktop\\StockManagementAPI\\wwwroot\\chunk-EJBM22HP.js.map",
+      "PackagePath": "staticwebassets\\chunk-EJBM22HP.js.map"
+    },
+    {
+      "Id": "C:\\Users\\Microsoft\\Desktop\\StockManagementAPI\\wwwroot\\chunk-EPBTHYZ2.js",
+      "PackagePath": "staticwebassets\\chunk-EPBTHYZ2.js"
+    },
+    {
+      "Id": "C:\\Users\\Microsoft\\Desktop\\StockManagementAPI\\wwwroot\\chunk-EPBTHYZ2.js.map",
+      "PackagePath": "staticwebassets\\chunk-EPBTHYZ2.js.map"
+    },
+    {
+      "Id": "C:\\Users\\Microsoft\\Desktop\\StockManagementAPI\\wwwroot\\chunk-ERWJ3DVQ.js",
+      "PackagePath": "staticwebassets\\chunk-ERWJ3DVQ.js"
+    },
+    {
+      "Id": "C:\\Users\\Microsoft\\Desktop\\StockManagementAPI\\wwwroot\\chunk-ESX7JKYV.js",
+      "PackagePath": "staticwebassets\\chunk-ESX7JKYV.js"
+    },
+    {
+      "Id": "C:\\Users\\Microsoft\\Desktop\\StockManagementAPI\\wwwroot\\chunk-ESX7JKYV.js.map",
+      "PackagePath": "staticwebassets\\chunk-ESX7JKYV.js.map"
+    },
+    {
+      "Id": "C:\\Users\\Microsoft\\Desktop\\StockManagementAPI\\wwwroot\\chunk-ETNZERZN.js",
+      "PackagePath": "staticwebassets\\chunk-ETNZERZN.js"
+    },
+    {
+      "Id": "C:\\Users\\Microsoft\\Desktop\\StockManagementAPI\\wwwroot\\chunk-ETNZERZN.js.map",
+      "PackagePath": "staticwebassets\\chunk-ETNZERZN.js.map"
+    },
+    {
+      "Id": "C:\\Users\\Microsoft\\Desktop\\StockManagementAPI\\wwwroot\\chunk-EVQJCU6Z.js",
+      "PackagePath": "staticwebassets\\chunk-EVQJCU6Z.js"
+    },
+    {
+      "Id": "C:\\Users\\Microsoft\\Desktop\\StockManagementAPI\\wwwroot\\chunk-EVQJCU6Z.js.map",
+      "PackagePath": "staticwebassets\\chunk-EVQJCU6Z.js.map"
+    },
+    {
+      "Id": "C:\\Users\\Microsoft\\Desktop\\StockManagementAPI\\wwwroot\\chunk-EWCETMBZ.js",
+      "PackagePath": "staticwebassets\\chunk-EWCETMBZ.js"
+    },
+    {
+      "Id": "C:\\Users\\Microsoft\\Desktop\\StockManagementAPI\\wwwroot\\chunk-EWCETMBZ.js.map",
+      "PackagePath": "staticwebassets\\chunk-EWCETMBZ.js.map"
+    },
+    {
+      "Id": "C:\\Users\\Microsoft\\Desktop\\StockManagementAPI\\wwwroot\\chunk-EZCLKDRK.js",
+      "PackagePath": "staticwebassets\\chunk-EZCLKDRK.js"
+    },
+    {
+      "Id": "C:\\Users\\Microsoft\\Desktop\\StockManagementAPI\\wwwroot\\chunk-EZCLKDRK.js.map",
+      "PackagePath": "staticwebassets\\chunk-EZCLKDRK.js.map"
+    },
+    {
+      "Id": "C:\\Users\\Microsoft\\Desktop\\StockManagementAPI\\wwwroot\\chunk-F2UDOCXI.js",
+      "PackagePath": "staticwebassets\\chunk-F2UDOCXI.js"
+    },
+    {
+      "Id": "C:\\Users\\Microsoft\\Desktop\\StockManagementAPI\\wwwroot\\chunk-F2X3VGZZ.js",
+      "PackagePath": "staticwebassets\\chunk-F2X3VGZZ.js"
+    },
+    {
+      "Id": "C:\\Users\\Microsoft\\Desktop\\StockManagementAPI\\wwwroot\\chunk-F5TQRWOB.js",
+      "PackagePath": "staticwebassets\\chunk-F5TQRWOB.js"
+    },
+    {
+      "Id": "C:\\Users\\Microsoft\\Desktop\\StockManagementAPI\\wwwroot\\chunk-F5TQRWOB.js.map",
+      "PackagePath": "staticwebassets\\chunk-F5TQRWOB.js.map"
+    },
+    {
+      "Id": "C:\\Users\\Microsoft\\Desktop\\StockManagementAPI\\wwwroot\\chunk-F7KJXT45.js",
+      "PackagePath": "staticwebassets\\chunk-F7KJXT45.js"
+    },
+    {
+      "Id": "C:\\Users\\Microsoft\\Desktop\\StockManagementAPI\\wwwroot\\chunk-F7KJXT45.js.map",
+      "PackagePath": "staticwebassets\\chunk-F7KJXT45.js.map"
+    },
+    {
+      "Id": "C:\\Users\\Microsoft\\Desktop\\StockManagementAPI\\wwwroot\\chunk-FISRTWNH.js",
+      "PackagePath": "staticwebassets\\chunk-FISRTWNH.js"
+    },
+    {
+      "Id": "C:\\Users\\Microsoft\\Desktop\\StockManagementAPI\\wwwroot\\chunk-FISRTWNH.js.map",
+      "PackagePath": "staticwebassets\\chunk-FISRTWNH.js.map"
+    },
+    {
+      "Id": "C:\\Users\\Microsoft\\Desktop\\StockManagementAPI\\wwwroot\\chunk-FIT6ATSH.js",
+      "PackagePath": "staticwebassets\\chunk-FIT6ATSH.js"
+    },
+    {
+      "Id": "C:\\Users\\Microsoft\\Desktop\\StockManagementAPI\\wwwroot\\chunk-FIT6ATSH.js.map",
+      "PackagePath": "staticwebassets\\chunk-FIT6ATSH.js.map"
+    },
+    {
+      "Id": "C:\\Users\\Microsoft\\Desktop\\StockManagementAPI\\wwwroot\\chunk-FJRHQFIO.js",
+      "PackagePath": "staticwebassets\\chunk-FJRHQFIO.js"
+    },
+    {
+      "Id": "C:\\Users\\Microsoft\\Desktop\\StockManagementAPI\\wwwroot\\chunk-FJRHQFIO.js.map",
+      "PackagePath": "staticwebassets\\chunk-FJRHQFIO.js.map"
+    },
+    {
+      "Id": "C:\\Users\\Microsoft\\Desktop\\StockManagementAPI\\wwwroot\\chunk-FOHD7S2D.js",
+      "PackagePath": "staticwebassets\\chunk-FOHD7S2D.js"
+    },
+    {
+      "Id": "C:\\Users\\Microsoft\\Desktop\\StockManagementAPI\\wwwroot\\chunk-FOHD7S2D.js.map",
+      "PackagePath": "staticwebassets\\chunk-FOHD7S2D.js.map"
+    },
+    {
+      "Id": "C:\\Users\\Microsoft\\Desktop\\StockManagementAPI\\wwwroot\\chunk-FZFCWYPC.js",
+      "PackagePath": "staticwebassets\\chunk-FZFCWYPC.js"
+    },
+    {
+      "Id": "C:\\Users\\Microsoft\\Desktop\\StockManagementAPI\\wwwroot\\chunk-FZFCWYPC.js.map",
+      "PackagePath": "staticwebassets\\chunk-FZFCWYPC.js.map"
+    },
+    {
+      "Id": "C:\\Users\\Microsoft\\Desktop\\StockManagementAPI\\wwwroot\\chunk-G5DIZ4JZ.js",
+      "PackagePath": "staticwebassets\\chunk-G5DIZ4JZ.js"
+    },
+    {
+      "Id": "C:\\Users\\Microsoft\\Desktop\\StockManagementAPI\\wwwroot\\chunk-G5DIZ4JZ.js.map",
+      "PackagePath": "staticwebassets\\chunk-G5DIZ4JZ.js.map"
+    },
+    {
+      "Id": "C:\\Users\\Microsoft\\Desktop\\StockManagementAPI\\wwwroot\\chunk-G7YEOHWY.js",
+      "PackagePath": "staticwebassets\\chunk-G7YEOHWY.js"
+    },
+    {
+      "Id": "C:\\Users\\Microsoft\\Desktop\\StockManagementAPI\\wwwroot\\chunk-G7YEOHWY.js.map",
+      "PackagePath": "staticwebassets\\chunk-G7YEOHWY.js.map"
+    },
+    {
+      "Id": "C:\\Users\\Microsoft\\Desktop\\StockManagementAPI\\wwwroot\\chunk-GBSDBLX4.js",
+      "PackagePath": "staticwebassets\\chunk-GBSDBLX4.js"
+    },
+    {
+      "Id": "C:\\Users\\Microsoft\\Desktop\\StockManagementAPI\\wwwroot\\chunk-GBSDBLX4.js.map",
+      "PackagePath": "staticwebassets\\chunk-GBSDBLX4.js.map"
+    },
+    {
+      "Id": "C:\\Users\\Microsoft\\Desktop\\StockManagementAPI\\wwwroot\\chunk-GHABMUMC.js",
+      "PackagePath": "staticwebassets\\chunk-GHABMUMC.js"
+    },
+    {
+      "Id": "C:\\Users\\Microsoft\\Desktop\\StockManagementAPI\\wwwroot\\chunk-GHABMUMC.js.map",
+      "PackagePath": "staticwebassets\\chunk-GHABMUMC.js.map"
+    },
+    {
+      "Id": "C:\\Users\\Microsoft\\Desktop\\StockManagementAPI\\wwwroot\\chunk-GWCBNVYW.js",
+      "PackagePath": "staticwebassets\\chunk-GWCBNVYW.js"
+    },
+    {
+      "Id": "C:\\Users\\Microsoft\\Desktop\\StockManagementAPI\\wwwroot\\chunk-GYLOC2YM.js",
+      "PackagePath": "staticwebassets\\chunk-GYLOC2YM.js"
+    },
+    {
+      "Id": "C:\\Users\\Microsoft\\Desktop\\StockManagementAPI\\wwwroot\\chunk-HCF4SYTH.js",
+      "PackagePath": "staticwebassets\\chunk-HCF4SYTH.js"
+    },
+    {
+      "Id": "C:\\Users\\Microsoft\\Desktop\\StockManagementAPI\\wwwroot\\chunk-HCF4SYTH.js.map",
+      "PackagePath": "staticwebassets\\chunk-HCF4SYTH.js.map"
+    },
+    {
+      "Id": "C:\\Users\\Microsoft\\Desktop\\StockManagementAPI\\wwwroot\\chunk-HFYRKGZG.js",
+      "PackagePath": "staticwebassets\\chunk-HFYRKGZG.js"
+    },
+    {
+      "Id": "C:\\Users\\Microsoft\\Desktop\\StockManagementAPI\\wwwroot\\chunk-HFYRKGZG.js.map",
+      "PackagePath": "staticwebassets\\chunk-HFYRKGZG.js.map"
+    },
+    {
+      "Id": "C:\\Users\\Microsoft\\Desktop\\StockManagementAPI\\wwwroot\\chunk-HJHLLZAQ.js",
+      "PackagePath": "staticwebassets\\chunk-HJHLLZAQ.js"
+    },
+    {
+      "Id": "C:\\Users\\Microsoft\\Desktop\\StockManagementAPI\\wwwroot\\chunk-HJHLLZAQ.js.map",
+      "PackagePath": "staticwebassets\\chunk-HJHLLZAQ.js.map"
+    },
+    {
+      "Id": "C:\\Users\\Microsoft\\Desktop\\StockManagementAPI\\wwwroot\\chunk-HJJYG5CS.js",
+      "PackagePath": "staticwebassets\\chunk-HJJYG5CS.js"
+    },
+    {
+      "Id": "C:\\Users\\Microsoft\\Desktop\\StockManagementAPI\\wwwroot\\chunk-HJJYG5CS.js.map",
+      "PackagePath": "staticwebassets\\chunk-HJJYG5CS.js.map"
+    },
+    {
+      "Id": "C:\\Users\\Microsoft\\Desktop\\StockManagementAPI\\wwwroot\\chunk-HNO2766Z.js",
+      "PackagePath": "staticwebassets\\chunk-HNO2766Z.js"
+    },
+    {
+      "Id": "C:\\Users\\Microsoft\\Desktop\\StockManagementAPI\\wwwroot\\chunk-HNO2766Z.js.map",
+      "PackagePath": "staticwebassets\\chunk-HNO2766Z.js.map"
+    },
+    {
+      "Id": "C:\\Users\\Microsoft\\Desktop\\StockManagementAPI\\wwwroot\\chunk-HVNWCRIX.js",
+      "PackagePath": "staticwebassets\\chunk-HVNWCRIX.js"
+    },
+    {
+      "Id": "C:\\Users\\Microsoft\\Desktop\\StockManagementAPI\\wwwroot\\chunk-HVNWCRIX.js.map",
+      "PackagePath": "staticwebassets\\chunk-HVNWCRIX.js.map"
+    },
+    {
+      "Id": "C:\\Users\\Microsoft\\Desktop\\StockManagementAPI\\wwwroot\\chunk-HVYJVU6K.js",
+      "PackagePath": "staticwebassets\\chunk-HVYJVU6K.js"
+    },
+    {
+      "Id": "C:\\Users\\Microsoft\\Desktop\\StockManagementAPI\\wwwroot\\chunk-HVYJVU6K.js.map",
+      "PackagePath": "staticwebassets\\chunk-HVYJVU6K.js.map"
+    },
+    {
+      "Id": "C:\\Users\\Microsoft\\Desktop\\StockManagementAPI\\wwwroot\\chunk-HZAR3IG7.js",
+      "PackagePath": "staticwebassets\\chunk-HZAR3IG7.js"
+    },
+    {
+      "Id": "C:\\Users\\Microsoft\\Desktop\\StockManagementAPI\\wwwroot\\chunk-HZAR3IG7.js.map",
+      "PackagePath": "staticwebassets\\chunk-HZAR3IG7.js.map"
+    },
+    {
+      "Id": "C:\\Users\\Microsoft\\Desktop\\StockManagementAPI\\wwwroot\\chunk-IDK3HCZF.js",
+      "PackagePath": "staticwebassets\\chunk-IDK3HCZF.js"
+    },
+    {
+      "Id": "C:\\Users\\Microsoft\\Desktop\\StockManagementAPI\\wwwroot\\chunk-IDK3HCZF.js.map",
+      "PackagePath": "staticwebassets\\chunk-IDK3HCZF.js.map"
+    },
+    {
+      "Id": "C:\\Users\\Microsoft\\Desktop\\StockManagementAPI\\wwwroot\\chunk-ILYK55XF.js",
+      "PackagePath": "staticwebassets\\chunk-ILYK55XF.js"
+    },
+    {
+      "Id": "C:\\Users\\Microsoft\\Desktop\\StockManagementAPI\\wwwroot\\chunk-ILYK55XF.js.map",
+      "PackagePath": "staticwebassets\\chunk-ILYK55XF.js.map"
+    },
+    {
+      "Id": "C:\\Users\\Microsoft\\Desktop\\StockManagementAPI\\wwwroot\\chunk-IX57EWOO.js",
+      "PackagePath": "staticwebassets\\chunk-IX57EWOO.js"
+    },
+    {
+      "Id": "C:\\Users\\Microsoft\\Desktop\\StockManagementAPI\\wwwroot\\chunk-IXW6GM6Y.js",
+      "PackagePath": "staticwebassets\\chunk-IXW6GM6Y.js"
+    },
+    {
+      "Id": "C:\\Users\\Microsoft\\Desktop\\StockManagementAPI\\wwwroot\\chunk-IXW6GM6Y.js.map",
+      "PackagePath": "staticwebassets\\chunk-IXW6GM6Y.js.map"
+    },
+    {
+      "Id": "C:\\Users\\Microsoft\\Desktop\\StockManagementAPI\\wwwroot\\chunk-IZ2F56YJ.js",
+      "PackagePath": "staticwebassets\\chunk-IZ2F56YJ.js"
+    },
+    {
+      "Id": "C:\\Users\\Microsoft\\Desktop\\StockManagementAPI\\wwwroot\\chunk-JFS43Q7E.js",
+      "PackagePath": "staticwebassets\\chunk-JFS43Q7E.js"
+    },
+    {
+      "Id": "C:\\Users\\Microsoft\\Desktop\\StockManagementAPI\\wwwroot\\chunk-JFS43Q7E.js.map",
+      "PackagePath": "staticwebassets\\chunk-JFS43Q7E.js.map"
+    },
+    {
+      "Id": "C:\\Users\\Microsoft\\Desktop\\StockManagementAPI\\wwwroot\\chunk-JKSRJM3Z.js",
+      "PackagePath": "staticwebassets\\chunk-JKSRJM3Z.js"
+    },
+    {
+      "Id": "C:\\Users\\Microsoft\\Desktop\\StockManagementAPI\\wwwroot\\chunk-JRNYXJHL.js",
+      "PackagePath": "staticwebassets\\chunk-JRNYXJHL.js"
+    },
+    {
+      "Id": "C:\\Users\\Microsoft\\Desktop\\StockManagementAPI\\wwwroot\\chunk-JRNYXJHL.js.map",
+      "PackagePath": "staticwebassets\\chunk-JRNYXJHL.js.map"
+    },
+    {
+      "Id": "C:\\Users\\Microsoft\\Desktop\\StockManagementAPI\\wwwroot\\chunk-JYQUB3JB.js",
+      "PackagePath": "staticwebassets\\chunk-JYQUB3JB.js"
+    },
+    {
+      "Id": "C:\\Users\\Microsoft\\Desktop\\StockManagementAPI\\wwwroot\\chunk-JYQUB3JB.js.map",
+      "PackagePath": "staticwebassets\\chunk-JYQUB3JB.js.map"
+    },
+    {
+      "Id": "C:\\Users\\Microsoft\\Desktop\\StockManagementAPI\\wwwroot\\chunk-JZWHTTZS.js",
+      "PackagePath": "staticwebassets\\chunk-JZWHTTZS.js"
+    },
+    {
+      "Id": "C:\\Users\\Microsoft\\Desktop\\StockManagementAPI\\wwwroot\\chunk-JZWHTTZS.js.map",
+      "PackagePath": "staticwebassets\\chunk-JZWHTTZS.js.map"
+    },
+    {
+      "Id": "C:\\Users\\Microsoft\\Desktop\\StockManagementAPI\\wwwroot\\chunk-K7GZKYSU.js",
+      "PackagePath": "staticwebassets\\chunk-K7GZKYSU.js"
+    },
+    {
+      "Id": "C:\\Users\\Microsoft\\Desktop\\StockManagementAPI\\wwwroot\\chunk-K7GZKYSU.js.map",
+      "PackagePath": "staticwebassets\\chunk-K7GZKYSU.js.map"
+    },
+    {
+      "Id": "C:\\Users\\Microsoft\\Desktop\\StockManagementAPI\\wwwroot\\chunk-KJ3XAJWP.js",
+      "PackagePath": "staticwebassets\\chunk-KJ3XAJWP.js"
+    },
+    {
+      "Id": "C:\\Users\\Microsoft\\Desktop\\StockManagementAPI\\wwwroot\\chunk-KJ3XAJWP.js.map",
+      "PackagePath": "staticwebassets\\chunk-KJ3XAJWP.js.map"
+    },
+    {
+      "Id": "C:\\Users\\Microsoft\\Desktop\\StockManagementAPI\\wwwroot\\chunk-KNLQM2CG.js",
+      "PackagePath": "staticwebassets\\chunk-KNLQM2CG.js"
+    },
+    {
+      "Id": "C:\\Users\\Microsoft\\Desktop\\StockManagementAPI\\wwwroot\\chunk-KNLQM2CG.js.map",
+      "PackagePath": "staticwebassets\\chunk-KNLQM2CG.js.map"
+    },
+    {
+      "Id": "C:\\Users\\Microsoft\\Desktop\\StockManagementAPI\\wwwroot\\chunk-KRNBPJYL.js",
+      "PackagePath": "staticwebassets\\chunk-KRNBPJYL.js"
+    },
+    {
+      "Id": "C:\\Users\\Microsoft\\Desktop\\StockManagementAPI\\wwwroot\\chunk-KRNBPJYL.js.map",
+      "PackagePath": "staticwebassets\\chunk-KRNBPJYL.js.map"
+    },
+    {
+      "Id": "C:\\Users\\Microsoft\\Desktop\\StockManagementAPI\\wwwroot\\chunk-LA3DOJWO.js",
+      "PackagePath": "staticwebassets\\chunk-LA3DOJWO.js"
+    },
+    {
+      "Id": "C:\\Users\\Microsoft\\Desktop\\StockManagementAPI\\wwwroot\\chunk-LA3DOJWO.js.map",
+      "PackagePath": "staticwebassets\\chunk-LA3DOJWO.js.map"
+    },
+    {
+      "Id": "C:\\Users\\Microsoft\\Desktop\\StockManagementAPI\\wwwroot\\chunk-LAR5DMFX.js",
+      "PackagePath": "staticwebassets\\chunk-LAR5DMFX.js"
+    },
+    {
+      "Id": "C:\\Users\\Microsoft\\Desktop\\StockManagementAPI\\wwwroot\\chunk-LBG3JMLM.js",
+      "PackagePath": "staticwebassets\\chunk-LBG3JMLM.js"
+    },
+    {
+      "Id": "C:\\Users\\Microsoft\\Desktop\\StockManagementAPI\\wwwroot\\chunk-LBG3JMLM.js.map",
+      "PackagePath": "staticwebassets\\chunk-LBG3JMLM.js.map"
+    },
+    {
+      "Id": "C:\\Users\\Microsoft\\Desktop\\StockManagementAPI\\wwwroot\\chunk-LJ4X3TFP.js",
+      "PackagePath": "staticwebassets\\chunk-LJ4X3TFP.js"
+    },
+    {
+      "Id": "C:\\Users\\Microsoft\\Desktop\\StockManagementAPI\\wwwroot\\chunk-LJ4X3TFP.js.map",
+      "PackagePath": "staticwebassets\\chunk-LJ4X3TFP.js.map"
+    },
+    {
+      "Id": "C:\\Users\\Microsoft\\Desktop\\StockManagementAPI\\wwwroot\\chunk-LJPEOSBP.js",
+      "PackagePath": "staticwebassets\\chunk-LJPEOSBP.js"
+    },
+    {
+      "Id": "C:\\Users\\Microsoft\\Desktop\\StockManagementAPI\\wwwroot\\chunk-LJPEOSBP.js.map",
+      "PackagePath": "staticwebassets\\chunk-LJPEOSBP.js.map"
+    },
+    {
+      "Id": "C:\\Users\\Microsoft\\Desktop\\StockManagementAPI\\wwwroot\\chunk-LNJQ4M33.js",
+      "PackagePath": "staticwebassets\\chunk-LNJQ4M33.js"
+    },
+    {
+      "Id": "C:\\Users\\Microsoft\\Desktop\\StockManagementAPI\\wwwroot\\chunk-LNJQ4M33.js.map",
+      "PackagePath": "staticwebassets\\chunk-LNJQ4M33.js.map"
+    },
+    {
+      "Id": "C:\\Users\\Microsoft\\Desktop\\StockManagementAPI\\wwwroot\\chunk-LXKESWFN.js",
+      "PackagePath": "staticwebassets\\chunk-LXKESWFN.js"
+    },
+    {
+      "Id": "C:\\Users\\Microsoft\\Desktop\\StockManagementAPI\\wwwroot\\chunk-LXKESWFN.js.map",
+      "PackagePath": "staticwebassets\\chunk-LXKESWFN.js.map"
+    },
+    {
+      "Id": "C:\\Users\\Microsoft\\Desktop\\StockManagementAPI\\wwwroot\\chunk-LZVRXDRL.js",
+      "PackagePath": "staticwebassets\\chunk-LZVRXDRL.js"
+    },
+    {
+      "Id": "C:\\Users\\Microsoft\\Desktop\\StockManagementAPI\\wwwroot\\chunk-LZVRXDRL.js.map",
+      "PackagePath": "staticwebassets\\chunk-LZVRXDRL.js.map"
+    },
+    {
+      "Id": "C:\\Users\\Microsoft\\Desktop\\StockManagementAPI\\wwwroot\\chunk-MAL4NW3A.js",
+      "PackagePath": "staticwebassets\\chunk-MAL4NW3A.js"
+    },
+    {
+      "Id": "C:\\Users\\Microsoft\\Desktop\\StockManagementAPI\\wwwroot\\chunk-MAL4NW3A.js.map",
+      "PackagePath": "staticwebassets\\chunk-MAL4NW3A.js.map"
+    },
+    {
+      "Id": "C:\\Users\\Microsoft\\Desktop\\StockManagementAPI\\wwwroot\\chunk-MASG2PLX.js",
+      "PackagePath": "staticwebassets\\chunk-MASG2PLX.js"
+    },
+    {
+      "Id": "C:\\Users\\Microsoft\\Desktop\\StockManagementAPI\\wwwroot\\chunk-MASG2PLX.js.map",
+      "PackagePath": "staticwebassets\\chunk-MASG2PLX.js.map"
+    },
+    {
+      "Id": "C:\\Users\\Microsoft\\Desktop\\StockManagementAPI\\wwwroot\\chunk-MEPBQTF3.js",
+      "PackagePath": "staticwebassets\\chunk-MEPBQTF3.js"
+    },
+    {
+      "Id": "C:\\Users\\Microsoft\\Desktop\\StockManagementAPI\\wwwroot\\chunk-MIGI6REZ.js",
+      "PackagePath": "staticwebassets\\chunk-MIGI6REZ.js"
+    },
+    {
+      "Id": "C:\\Users\\Microsoft\\Desktop\\StockManagementAPI\\wwwroot\\chunk-MIGI6REZ.js.map",
+      "PackagePath": "staticwebassets\\chunk-MIGI6REZ.js.map"
+    },
+    {
+      "Id": "C:\\Users\\Microsoft\\Desktop\\StockManagementAPI\\wwwroot\\chunk-MKRWYKJ2.js",
+      "PackagePath": "staticwebassets\\chunk-MKRWYKJ2.js"
+    },
+    {
+      "Id": "C:\\Users\\Microsoft\\Desktop\\StockManagementAPI\\wwwroot\\chunk-MKRWYKJ2.js.map",
+      "PackagePath": "staticwebassets\\chunk-MKRWYKJ2.js.map"
+    },
+    {
+      "Id": "C:\\Users\\Microsoft\\Desktop\\StockManagementAPI\\wwwroot\\chunk-ML7233WW.js",
+      "PackagePath": "staticwebassets\\chunk-ML7233WW.js"
+    },
+    {
+      "Id": "C:\\Users\\Microsoft\\Desktop\\StockManagementAPI\\wwwroot\\chunk-ML7233WW.js.map",
+      "PackagePath": "staticwebassets\\chunk-ML7233WW.js.map"
+    },
+    {
+      "Id": "C:\\Users\\Microsoft\\Desktop\\StockManagementAPI\\wwwroot\\chunk-MN3VM3QE.js",
+      "PackagePath": "staticwebassets\\chunk-MN3VM3QE.js"
+    },
+    {
+      "Id": "C:\\Users\\Microsoft\\Desktop\\StockManagementAPI\\wwwroot\\chunk-MQ32AFSL.js",
+      "PackagePath": "staticwebassets\\chunk-MQ32AFSL.js"
+    },
+    {
+      "Id": "C:\\Users\\Microsoft\\Desktop\\StockManagementAPI\\wwwroot\\chunk-MQ32AFSL.js.map",
+      "PackagePath": "staticwebassets\\chunk-MQ32AFSL.js.map"
+    },
+    {
+      "Id": "C:\\Users\\Microsoft\\Desktop\\StockManagementAPI\\wwwroot\\chunk-NAFIDUL5.js",
+      "PackagePath": "staticwebassets\\chunk-NAFIDUL5.js"
+    },
+    {
+      "Id": "C:\\Users\\Microsoft\\Desktop\\StockManagementAPI\\wwwroot\\chunk-NAFIDUL5.js.map",
+      "PackagePath": "staticwebassets\\chunk-NAFIDUL5.js.map"
+    },
+    {
+      "Id": "C:\\Users\\Microsoft\\Desktop\\StockManagementAPI\\wwwroot\\chunk-NPDYPGY3.js",
+      "PackagePath": "staticwebassets\\chunk-NPDYPGY3.js"
+    },
+    {
+      "Id": "C:\\Users\\Microsoft\\Desktop\\StockManagementAPI\\wwwroot\\chunk-NPDYPGY3.js.map",
+      "PackagePath": "staticwebassets\\chunk-NPDYPGY3.js.map"
+    },
+    {
+      "Id": "C:\\Users\\Microsoft\\Desktop\\StockManagementAPI\\wwwroot\\chunk-NPP6UUYW.js",
+      "PackagePath": "staticwebassets\\chunk-NPP6UUYW.js"
+    },
+    {
+      "Id": "C:\\Users\\Microsoft\\Desktop\\StockManagementAPI\\wwwroot\\chunk-NPP6UUYW.js.map",
+      "PackagePath": "staticwebassets\\chunk-NPP6UUYW.js.map"
+    },
+    {
+      "Id": "C:\\Users\\Microsoft\\Desktop\\StockManagementAPI\\wwwroot\\chunk-NRA66HQH.js",
+      "PackagePath": "staticwebassets\\chunk-NRA66HQH.js"
+    },
+    {
+      "Id": "C:\\Users\\Microsoft\\Desktop\\StockManagementAPI\\wwwroot\\chunk-NRA66HQH.js.map",
+      "PackagePath": "staticwebassets\\chunk-NRA66HQH.js.map"
+    },
+    {
+      "Id": "C:\\Users\\Microsoft\\Desktop\\StockManagementAPI\\wwwroot\\chunk-NRUG25PP.js",
+      "PackagePath": "staticwebassets\\chunk-NRUG25PP.js"
+    },
+    {
+      "Id": "C:\\Users\\Microsoft\\Desktop\\StockManagementAPI\\wwwroot\\chunk-NRUG25PP.js.map",
+      "PackagePath": "staticwebassets\\chunk-NRUG25PP.js.map"
+    },
+    {
+      "Id": "C:\\Users\\Microsoft\\Desktop\\StockManagementAPI\\wwwroot\\chunk-NRY3BUTE.js",
+      "PackagePath": "staticwebassets\\chunk-NRY3BUTE.js"
+    },
+    {
+      "Id": "C:\\Users\\Microsoft\\Desktop\\StockManagementAPI\\wwwroot\\chunk-NYKYX5YP.js",
+      "PackagePath": "staticwebassets\\chunk-NYKYX5YP.js"
+    },
+    {
+      "Id": "C:\\Users\\Microsoft\\Desktop\\StockManagementAPI\\wwwroot\\chunk-NYKYX5YP.js.map",
+      "PackagePath": "staticwebassets\\chunk-NYKYX5YP.js.map"
+    },
+    {
+      "Id": "C:\\Users\\Microsoft\\Desktop\\StockManagementAPI\\wwwroot\\chunk-OA2LCXLY.js",
+      "PackagePath": "staticwebassets\\chunk-OA2LCXLY.js"
+    },
+    {
+      "Id": "C:\\Users\\Microsoft\\Desktop\\StockManagementAPI\\wwwroot\\chunk-OA2LCXLY.js.map",
+      "PackagePath": "staticwebassets\\chunk-OA2LCXLY.js.map"
+    },
+    {
+      "Id": "C:\\Users\\Microsoft\\Desktop\\StockManagementAPI\\wwwroot\\chunk-OCLCSOFX.js",
+      "PackagePath": "staticwebassets\\chunk-OCLCSOFX.js"
+    },
+    {
+      "Id": "C:\\Users\\Microsoft\\Desktop\\StockManagementAPI\\wwwroot\\chunk-OCLCSOFX.js.map",
+      "PackagePath": "staticwebassets\\chunk-OCLCSOFX.js.map"
+    },
+    {
+      "Id": "C:\\Users\\Microsoft\\Desktop\\StockManagementAPI\\wwwroot\\chunk-OJLGQBNQ.js",
+      "PackagePath": "staticwebassets\\chunk-OJLGQBNQ.js"
+    },
+    {
+      "Id": "C:\\Users\\Microsoft\\Desktop\\StockManagementAPI\\wwwroot\\chunk-OJLGQBNQ.js.map",
+      "PackagePath": "staticwebassets\\chunk-OJLGQBNQ.js.map"
+    },
+    {
+      "Id": "C:\\Users\\Microsoft\\Desktop\\StockManagementAPI\\wwwroot\\chunk-OWOIQBWT.js",
+      "PackagePath": "staticwebassets\\chunk-OWOIQBWT.js"
+    },
+    {
+      "Id": "C:\\Users\\Microsoft\\Desktop\\StockManagementAPI\\wwwroot\\chunk-OWOIQBWT.js.map",
+      "PackagePath": "staticwebassets\\chunk-OWOIQBWT.js.map"
+    },
+    {
+      "Id": "C:\\Users\\Microsoft\\Desktop\\StockManagementAPI\\wwwroot\\chunk-OZPFSHEC.js",
+      "PackagePath": "staticwebassets\\chunk-OZPFSHEC.js"
+    },
+    {
+      "Id": "C:\\Users\\Microsoft\\Desktop\\StockManagementAPI\\wwwroot\\chunk-OZPFSHEC.js.map",
+      "PackagePath": "staticwebassets\\chunk-OZPFSHEC.js.map"
+    },
+    {
+      "Id": "C:\\Users\\Microsoft\\Desktop\\StockManagementAPI\\wwwroot\\chunk-PZIIKCD7.js",
+      "PackagePath": "staticwebassets\\chunk-PZIIKCD7.js"
+    },
+    {
+      "Id": "C:\\Users\\Microsoft\\Desktop\\StockManagementAPI\\wwwroot\\chunk-Q53RG3JU.js",
+      "PackagePath": "staticwebassets\\chunk-Q53RG3JU.js"
+    },
+    {
+      "Id": "C:\\Users\\Microsoft\\Desktop\\StockManagementAPI\\wwwroot\\chunk-QDUE2NEF.js",
+      "PackagePath": "staticwebassets\\chunk-QDUE2NEF.js"
+    },
+    {
+      "Id": "C:\\Users\\Microsoft\\Desktop\\StockManagementAPI\\wwwroot\\chunk-QEUFFVBG.js",
+      "PackagePath": "staticwebassets\\chunk-QEUFFVBG.js"
+    },
+    {
+      "Id": "C:\\Users\\Microsoft\\Desktop\\StockManagementAPI\\wwwroot\\chunk-QEUFFVBG.js.map",
+      "PackagePath": "staticwebassets\\chunk-QEUFFVBG.js.map"
+    },
+    {
+      "Id": "C:\\Users\\Microsoft\\Desktop\\StockManagementAPI\\wwwroot\\chunk-QFF25ZUZ.js",
+      "PackagePath": "staticwebassets\\chunk-QFF25ZUZ.js"
+    },
+    {
+      "Id": "C:\\Users\\Microsoft\\Desktop\\StockManagementAPI\\wwwroot\\chunk-QP5EE2PK.js",
+      "PackagePath": "staticwebassets\\chunk-QP5EE2PK.js"
+    },
+    {
+      "Id": "C:\\Users\\Microsoft\\Desktop\\StockManagementAPI\\wwwroot\\chunk-QPC4OZGH.js",
+      "PackagePath": "staticwebassets\\chunk-QPC4OZGH.js"
+    },
+    {
+      "Id": "C:\\Users\\Microsoft\\Desktop\\StockManagementAPI\\wwwroot\\chunk-QPC4OZGH.js.map",
+      "PackagePath": "staticwebassets\\chunk-QPC4OZGH.js.map"
+    },
+    {
+      "Id": "C:\\Users\\Microsoft\\Desktop\\StockManagementAPI\\wwwroot\\chunk-QQJLIWCE.js",
+      "PackagePath": "staticwebassets\\chunk-QQJLIWCE.js"
+    },
+    {
+      "Id": "C:\\Users\\Microsoft\\Desktop\\StockManagementAPI\\wwwroot\\chunk-QQJLIWCE.js.map",
+      "PackagePath": "staticwebassets\\chunk-QQJLIWCE.js.map"
+    },
+    {
+      "Id": "C:\\Users\\Microsoft\\Desktop\\StockManagementAPI\\wwwroot\\chunk-QRUXZP63.js",
+      "PackagePath": "staticwebassets\\chunk-QRUXZP63.js"
+    },
+    {
+      "Id": "C:\\Users\\Microsoft\\Desktop\\StockManagementAPI\\wwwroot\\chunk-QRUXZP63.js.map",
+      "PackagePath": "staticwebassets\\chunk-QRUXZP63.js.map"
+    },
+    {
+      "Id": "C:\\Users\\Microsoft\\Desktop\\StockManagementAPI\\wwwroot\\chunk-QSXW3JJZ.js",
+      "PackagePath": "staticwebassets\\chunk-QSXW3JJZ.js"
+    },
+    {
+      "Id": "C:\\Users\\Microsoft\\Desktop\\StockManagementAPI\\wwwroot\\chunk-QUN6GYLA.js",
+      "PackagePath": "staticwebassets\\chunk-QUN6GYLA.js"
+    },
+    {
+      "Id": "C:\\Users\\Microsoft\\Desktop\\StockManagementAPI\\wwwroot\\chunk-QUN6GYLA.js.map",
+      "PackagePath": "staticwebassets\\chunk-QUN6GYLA.js.map"
+    },
+    {
+      "Id": "C:\\Users\\Microsoft\\Desktop\\StockManagementAPI\\wwwroot\\chunk-QXKKTPDQ.js",
+      "PackagePath": "staticwebassets\\chunk-QXKKTPDQ.js"
+    },
+    {
+      "Id": "C:\\Users\\Microsoft\\Desktop\\StockManagementAPI\\wwwroot\\chunk-QXKKTPDQ.js.map",
+      "PackagePath": "staticwebassets\\chunk-QXKKTPDQ.js.map"
+    },
+    {
+      "Id": "C:\\Users\\Microsoft\\Desktop\\StockManagementAPI\\wwwroot\\chunk-RLCNF4U5.js",
+      "PackagePath": "staticwebassets\\chunk-RLCNF4U5.js"
+    },
+    {
+      "Id": "C:\\Users\\Microsoft\\Desktop\\StockManagementAPI\\wwwroot\\chunk-RLCNF4U5.js.map",
+      "PackagePath": "staticwebassets\\chunk-RLCNF4U5.js.map"
+    },
+    {
+      "Id": "C:\\Users\\Microsoft\\Desktop\\StockManagementAPI\\wwwroot\\chunk-RMHNRAFH.js",
+      "PackagePath": "staticwebassets\\chunk-RMHNRAFH.js"
+    },
+    {
+      "Id": "C:\\Users\\Microsoft\\Desktop\\StockManagementAPI\\wwwroot\\chunk-RMHNRAFH.js.map",
+      "PackagePath": "staticwebassets\\chunk-RMHNRAFH.js.map"
+    },
+    {
+      "Id": "C:\\Users\\Microsoft\\Desktop\\StockManagementAPI\\wwwroot\\chunk-RNODLS7C.js",
+      "PackagePath": "staticwebassets\\chunk-RNODLS7C.js"
+    },
+    {
+      "Id": "C:\\Users\\Microsoft\\Desktop\\StockManagementAPI\\wwwroot\\chunk-RNODLS7C.js.map",
+      "PackagePath": "staticwebassets\\chunk-RNODLS7C.js.map"
+    },
+    {
+      "Id": "C:\\Users\\Microsoft\\Desktop\\StockManagementAPI\\wwwroot\\chunk-RSZOS3KJ.js",
+      "PackagePath": "staticwebassets\\chunk-RSZOS3KJ.js"
+    },
+    {
+      "Id": "C:\\Users\\Microsoft\\Desktop\\StockManagementAPI\\wwwroot\\chunk-RSZOS3KJ.js.map",
+      "PackagePath": "staticwebassets\\chunk-RSZOS3KJ.js.map"
+    },
+    {
+      "Id": "C:\\Users\\Microsoft\\Desktop\\StockManagementAPI\\wwwroot\\chunk-RWL5DCMY.js",
+      "PackagePath": "staticwebassets\\chunk-RWL5DCMY.js"
+    },
+    {
+      "Id": "C:\\Users\\Microsoft\\Desktop\\StockManagementAPI\\wwwroot\\chunk-RWL5DCMY.js.map",
+      "PackagePath": "staticwebassets\\chunk-RWL5DCMY.js.map"
+    },
+    {
+      "Id": "C:\\Users\\Microsoft\\Desktop\\StockManagementAPI\\wwwroot\\chunk-RZYLKOIJ.js",
+      "PackagePath": "staticwebassets\\chunk-RZYLKOIJ.js"
+    },
+    {
+      "Id": "C:\\Users\\Microsoft\\Desktop\\StockManagementAPI\\wwwroot\\chunk-RZYLKOIJ.js.map",
+      "PackagePath": "staticwebassets\\chunk-RZYLKOIJ.js.map"
+    },
+    {
+      "Id": "C:\\Users\\Microsoft\\Desktop\\StockManagementAPI\\wwwroot\\chunk-S3ZJJUR2.js",
+      "PackagePath": "staticwebassets\\chunk-S3ZJJUR2.js"
+    },
+    {
+      "Id": "C:\\Users\\Microsoft\\Desktop\\StockManagementAPI\\wwwroot\\chunk-S3ZJJUR2.js.map",
+      "PackagePath": "staticwebassets\\chunk-S3ZJJUR2.js.map"
+    },
+    {
+      "Id": "C:\\Users\\Microsoft\\Desktop\\StockManagementAPI\\wwwroot\\chunk-SI5LUTRY.js",
+      "PackagePath": "staticwebassets\\chunk-SI5LUTRY.js"
+    },
+    {
+      "Id": "C:\\Users\\Microsoft\\Desktop\\StockManagementAPI\\wwwroot\\chunk-SQMHFDZU.js",
+      "PackagePath": "staticwebassets\\chunk-SQMHFDZU.js"
+    },
+    {
+      "Id": "C:\\Users\\Microsoft\\Desktop\\StockManagementAPI\\wwwroot\\chunk-TDNUUCO5.js",
+      "PackagePath": "staticwebassets\\chunk-TDNUUCO5.js"
+    },
+    {
+      "Id": "C:\\Users\\Microsoft\\Desktop\\StockManagementAPI\\wwwroot\\chunk-TDNUUCO5.js.map",
+      "PackagePath": "staticwebassets\\chunk-TDNUUCO5.js.map"
+    },
+    {
+      "Id": "C:\\Users\\Microsoft\\Desktop\\StockManagementAPI\\wwwroot\\chunk-TEIBV4LL.js",
+      "PackagePath": "staticwebassets\\chunk-TEIBV4LL.js"
+    },
+    {
+      "Id": "C:\\Users\\Microsoft\\Desktop\\StockManagementAPI\\wwwroot\\chunk-TEIBV4LL.js.map",
+      "PackagePath": "staticwebassets\\chunk-TEIBV4LL.js.map"
+    },
+    {
+      "Id": "C:\\Users\\Microsoft\\Desktop\\StockManagementAPI\\wwwroot\\chunk-TH7SJM5H.js",
+      "PackagePath": "staticwebassets\\chunk-TH7SJM5H.js"
+    },
+    {
+      "Id": "C:\\Users\\Microsoft\\Desktop\\StockManagementAPI\\wwwroot\\chunk-TNQZIIUC.js",
+      "PackagePath": "staticwebassets\\chunk-TNQZIIUC.js"
+    },
+    {
+      "Id": "C:\\Users\\Microsoft\\Desktop\\StockManagementAPI\\wwwroot\\chunk-TNQZIIUC.js.map",
+      "PackagePath": "staticwebassets\\chunk-TNQZIIUC.js.map"
+    },
+    {
+      "Id": "C:\\Users\\Microsoft\\Desktop\\StockManagementAPI\\wwwroot\\chunk-TYFSJBNN.js",
+      "PackagePath": "staticwebassets\\chunk-TYFSJBNN.js"
+    },
+    {
+      "Id": "C:\\Users\\Microsoft\\Desktop\\StockManagementAPI\\wwwroot\\chunk-TYFSJBNN.js.map",
+      "PackagePath": "staticwebassets\\chunk-TYFSJBNN.js.map"
+    },
+    {
+      "Id": "C:\\Users\\Microsoft\\Desktop\\StockManagementAPI\\wwwroot\\chunk-TYQUFDCY.js",
+      "PackagePath": "staticwebassets\\chunk-TYQUFDCY.js"
+    },
+    {
+      "Id": "C:\\Users\\Microsoft\\Desktop\\StockManagementAPI\\wwwroot\\chunk-TYQUFDCY.js.map",
+      "PackagePath": "staticwebassets\\chunk-TYQUFDCY.js.map"
+    },
+    {
+      "Id": "C:\\Users\\Microsoft\\Desktop\\StockManagementAPI\\wwwroot\\chunk-U25TDCUG.js",
+      "PackagePath": "staticwebassets\\chunk-U25TDCUG.js"
+    },
+    {
+      "Id": "C:\\Users\\Microsoft\\Desktop\\StockManagementAPI\\wwwroot\\chunk-U25TDCUG.js.map",
+      "PackagePath": "staticwebassets\\chunk-U25TDCUG.js.map"
+    },
+    {
+      "Id": "C:\\Users\\Microsoft\\Desktop\\StockManagementAPI\\wwwroot\\chunk-UC2UZGV3.js",
+      "PackagePath": "staticwebassets\\chunk-UC2UZGV3.js"
+    },
+    {
+      "Id": "C:\\Users\\Microsoft\\Desktop\\StockManagementAPI\\wwwroot\\chunk-UC2UZGV3.js.map",
+      "PackagePath": "staticwebassets\\chunk-UC2UZGV3.js.map"
+    },
+    {
+      "Id": "C:\\Users\\Microsoft\\Desktop\\StockManagementAPI\\wwwroot\\chunk-UCSZDJ7J.js",
+      "PackagePath": "staticwebassets\\chunk-UCSZDJ7J.js"
+    },
+    {
+      "Id": "C:\\Users\\Microsoft\\Desktop\\StockManagementAPI\\wwwroot\\chunk-UCSZDJ7J.js.map",
+      "PackagePath": "staticwebassets\\chunk-UCSZDJ7J.js.map"
+    },
+    {
+      "Id": "C:\\Users\\Microsoft\\Desktop\\StockManagementAPI\\wwwroot\\chunk-UERD4A2W.js",
+      "PackagePath": "staticwebassets\\chunk-UERD4A2W.js"
+    },
+    {
+      "Id": "C:\\Users\\Microsoft\\Desktop\\StockManagementAPI\\wwwroot\\chunk-UERD4A2W.js.map",
+      "PackagePath": "staticwebassets\\chunk-UERD4A2W.js.map"
+    },
+    {
+      "Id": "C:\\Users\\Microsoft\\Desktop\\StockManagementAPI\\wwwroot\\chunk-ULBR3GSI.js",
+      "PackagePath": "staticwebassets\\chunk-ULBR3GSI.js"
+    },
+    {
+      "Id": "C:\\Users\\Microsoft\\Desktop\\StockManagementAPI\\wwwroot\\chunk-ULBR3GSI.js.map",
+      "PackagePath": "staticwebassets\\chunk-ULBR3GSI.js.map"
+    },
+    {
+      "Id": "C:\\Users\\Microsoft\\Desktop\\StockManagementAPI\\wwwroot\\chunk-UUCYOX2G.js",
+      "PackagePath": "staticwebassets\\chunk-UUCYOX2G.js"
+    },
+    {
+      "Id": "C:\\Users\\Microsoft\\Desktop\\StockManagementAPI\\wwwroot\\chunk-UUCYOX2G.js.map",
+      "PackagePath": "staticwebassets\\chunk-UUCYOX2G.js.map"
+    },
+    {
+      "Id": "C:\\Users\\Microsoft\\Desktop\\StockManagementAPI\\wwwroot\\chunk-UW5DDQFP.js",
+      "PackagePath": "staticwebassets\\chunk-UW5DDQFP.js"
+    },
+    {
+      "Id": "C:\\Users\\Microsoft\\Desktop\\StockManagementAPI\\wwwroot\\chunk-UZF4UYY2.js",
+      "PackagePath": "staticwebassets\\chunk-UZF4UYY2.js"
+    },
+    {
+      "Id": "C:\\Users\\Microsoft\\Desktop\\StockManagementAPI\\wwwroot\\chunk-UZF4UYY2.js.map",
+      "PackagePath": "staticwebassets\\chunk-UZF4UYY2.js.map"
+    },
+    {
+      "Id": "C:\\Users\\Microsoft\\Desktop\\StockManagementAPI\\wwwroot\\chunk-V3HRPBUR.js",
+      "PackagePath": "staticwebassets\\chunk-V3HRPBUR.js"
+    },
+    {
+      "Id": "C:\\Users\\Microsoft\\Desktop\\StockManagementAPI\\wwwroot\\chunk-V3HRPBUR.js.map",
+      "PackagePath": "staticwebassets\\chunk-V3HRPBUR.js.map"
+    },
+    {
+      "Id": "C:\\Users\\Microsoft\\Desktop\\StockManagementAPI\\wwwroot\\chunk-VK5Q5GEH.js",
+      "PackagePath": "staticwebassets\\chunk-VK5Q5GEH.js"
+    },
+    {
+      "Id": "C:\\Users\\Microsoft\\Desktop\\StockManagementAPI\\wwwroot\\chunk-VK5Q5GEH.js.map",
+      "PackagePath": "staticwebassets\\chunk-VK5Q5GEH.js.map"
+    },
+    {
+      "Id": "C:\\Users\\Microsoft\\Desktop\\StockManagementAPI\\wwwroot\\chunk-VVF4WA5F.js",
+      "PackagePath": "staticwebassets\\chunk-VVF4WA5F.js"
+    },
+    {
+      "Id": "C:\\Users\\Microsoft\\Desktop\\StockManagementAPI\\wwwroot\\chunk-VVF4WA5F.js.map",
+      "PackagePath": "staticwebassets\\chunk-VVF4WA5F.js.map"
+    },
+    {
+      "Id": "C:\\Users\\Microsoft\\Desktop\\StockManagementAPI\\wwwroot\\chunk-VVRJ5F6U.js",
+      "PackagePath": "staticwebassets\\chunk-VVRJ5F6U.js"
+    },
+    {
+      "Id": "C:\\Users\\Microsoft\\Desktop\\StockManagementAPI\\wwwroot\\chunk-VVRJ5F6U.js.map",
+      "PackagePath": "staticwebassets\\chunk-VVRJ5F6U.js.map"
+    },
+    {
+      "Id": "C:\\Users\\Microsoft\\Desktop\\StockManagementAPI\\wwwroot\\chunk-WBO3TXQ7.js",
+      "PackagePath": "staticwebassets\\chunk-WBO3TXQ7.js"
+    },
+    {
+      "Id": "C:\\Users\\Microsoft\\Desktop\\StockManagementAPI\\wwwroot\\chunk-WEFOUDGV.js",
+      "PackagePath": "staticwebassets\\chunk-WEFOUDGV.js"
+    },
+    {
+      "Id": "C:\\Users\\Microsoft\\Desktop\\StockManagementAPI\\wwwroot\\chunk-WFH4ITLA.js",
+      "PackagePath": "staticwebassets\\chunk-WFH4ITLA.js"
+    },
+    {
+      "Id": "C:\\Users\\Microsoft\\Desktop\\StockManagementAPI\\wwwroot\\chunk-WQ3RLYVK.js",
+      "PackagePath": "staticwebassets\\chunk-WQ3RLYVK.js"
+    },
+    {
+      "Id": "C:\\Users\\Microsoft\\Desktop\\StockManagementAPI\\wwwroot\\chunk-WQ3RLYVK.js.map",
+      "PackagePath": "staticwebassets\\chunk-WQ3RLYVK.js.map"
+    },
+    {
+      "Id": "C:\\Users\\Microsoft\\Desktop\\StockManagementAPI\\wwwroot\\chunk-XCJGHLW5.js",
+      "PackagePath": "staticwebassets\\chunk-XCJGHLW5.js"
+    },
+    {
+      "Id": "C:\\Users\\Microsoft\\Desktop\\StockManagementAPI\\wwwroot\\chunk-XCJGHLW5.js.map",
+      "PackagePath": "staticwebassets\\chunk-XCJGHLW5.js.map"
+    },
+    {
+      "Id": "C:\\Users\\Microsoft\\Desktop\\StockManagementAPI\\wwwroot\\chunk-XGBMJBPF.js",
+      "PackagePath": "staticwebassets\\chunk-XGBMJBPF.js"
+    },
+    {
+      "Id": "C:\\Users\\Microsoft\\Desktop\\StockManagementAPI\\wwwroot\\chunk-XGBMJBPF.js.map",
+      "PackagePath": "staticwebassets\\chunk-XGBMJBPF.js.map"
+    },
+    {
+      "Id": "C:\\Users\\Microsoft\\Desktop\\StockManagementAPI\\wwwroot\\chunk-XJXWDZ2W.js",
+      "PackagePath": "staticwebassets\\chunk-XJXWDZ2W.js"
+    },
+    {
+      "Id": "C:\\Users\\Microsoft\\Desktop\\StockManagementAPI\\wwwroot\\chunk-XSL5L7Y5.js",
+      "PackagePath": "staticwebassets\\chunk-XSL5L7Y5.js"
+    },
+    {
+      "Id": "C:\\Users\\Microsoft\\Desktop\\StockManagementAPI\\wwwroot\\chunk-XY2QUJGO.js",
+      "PackagePath": "staticwebassets\\chunk-XY2QUJGO.js"
+    },
+    {
+      "Id": "C:\\Users\\Microsoft\\Desktop\\StockManagementAPI\\wwwroot\\chunk-Y7TWEO52.js",
+      "PackagePath": "staticwebassets\\chunk-Y7TWEO52.js"
+    },
+    {
+      "Id": "C:\\Users\\Microsoft\\Desktop\\StockManagementAPI\\wwwroot\\chunk-Y7TWEO52.js.map",
+      "PackagePath": "staticwebassets\\chunk-Y7TWEO52.js.map"
+    },
+    {
+      "Id": "C:\\Users\\Microsoft\\Desktop\\StockManagementAPI\\wwwroot\\chunk-YD362U4S.js",
+      "PackagePath": "staticwebassets\\chunk-YD362U4S.js"
+    },
+    {
+      "Id": "C:\\Users\\Microsoft\\Desktop\\StockManagementAPI\\wwwroot\\chunk-YD362U4S.js.map",
+      "PackagePath": "staticwebassets\\chunk-YD362U4S.js.map"
+    },
+    {
+      "Id": "C:\\Users\\Microsoft\\Desktop\\StockManagementAPI\\wwwroot\\chunk-YEXW45IW.js",
+      "PackagePath": "staticwebassets\\chunk-YEXW45IW.js"
+    },
+    {
+      "Id": "C:\\Users\\Microsoft\\Desktop\\StockManagementAPI\\wwwroot\\chunk-YEXW45IW.js.map",
+      "PackagePath": "staticwebassets\\chunk-YEXW45IW.js.map"
+    },
+    {
+      "Id": "C:\\Users\\Microsoft\\Desktop\\StockManagementAPI\\wwwroot\\chunk-YFGNT6M3.js",
+      "PackagePath": "staticwebassets\\chunk-YFGNT6M3.js"
+    },
+    {
+      "Id": "C:\\Users\\Microsoft\\Desktop\\StockManagementAPI\\wwwroot\\chunk-YFGNT6M3.js.map",
+      "PackagePath": "staticwebassets\\chunk-YFGNT6M3.js.map"
+    },
+    {
+      "Id": "C:\\Users\\Microsoft\\Desktop\\StockManagementAPI\\wwwroot\\chunk-YHSWSO3H.js",
+      "PackagePath": "staticwebassets\\chunk-YHSWSO3H.js"
+    },
+    {
+      "Id": "C:\\Users\\Microsoft\\Desktop\\StockManagementAPI\\wwwroot\\chunk-YHSWSO3H.js.map",
+      "PackagePath": "staticwebassets\\chunk-YHSWSO3H.js.map"
+    },
+    {
+      "Id": "C:\\Users\\Microsoft\\Desktop\\StockManagementAPI\\wwwroot\\chunk-YIHKJDD7.js",
+      "PackagePath": "staticwebassets\\chunk-YIHKJDD7.js"
+    },
+    {
+      "Id": "C:\\Users\\Microsoft\\Desktop\\StockManagementAPI\\wwwroot\\chunk-YIHKJDD7.js.map",
+      "PackagePath": "staticwebassets\\chunk-YIHKJDD7.js.map"
+    },
+    {
+      "Id": "C:\\Users\\Microsoft\\Desktop\\StockManagementAPI\\wwwroot\\chunk-YNMTHILL.js",
+      "PackagePath": "staticwebassets\\chunk-YNMTHILL.js"
+    },
+    {
+      "Id": "C:\\Users\\Microsoft\\Desktop\\StockManagementAPI\\wwwroot\\chunk-YNMTHILL.js.map",
+      "PackagePath": "staticwebassets\\chunk-YNMTHILL.js.map"
+    },
+    {
+      "Id": "C:\\Users\\Microsoft\\Desktop\\StockManagementAPI\\wwwroot\\chunk-YPGGAZOX.js",
+      "PackagePath": "staticwebassets\\chunk-YPGGAZOX.js"
+    },
+    {
+      "Id": "C:\\Users\\Microsoft\\Desktop\\StockManagementAPI\\wwwroot\\chunk-YPGGAZOX.js.map",
+      "PackagePath": "staticwebassets\\chunk-YPGGAZOX.js.map"
+    },
+    {
+      "Id": "C:\\Users\\Microsoft\\Desktop\\StockManagementAPI\\wwwroot\\chunk-YRZBESY3.js",
+      "PackagePath": "staticwebassets\\chunk-YRZBESY3.js"
+    },
+    {
+      "Id": "C:\\Users\\Microsoft\\Desktop\\StockManagementAPI\\wwwroot\\chunk-YRZBESY3.js.map",
+      "PackagePath": "staticwebassets\\chunk-YRZBESY3.js.map"
+    },
+    {
+      "Id": "C:\\Users\\Microsoft\\Desktop\\StockManagementAPI\\wwwroot\\chunk-YSKDQWEA.js",
+      "PackagePath": "staticwebassets\\chunk-YSKDQWEA.js"
+    },
+    {
+      "Id": "C:\\Users\\Microsoft\\Desktop\\StockManagementAPI\\wwwroot\\chunk-YSKDQWEA.js.map",
+      "PackagePath": "staticwebassets\\chunk-YSKDQWEA.js.map"
+    },
+    {
+      "Id": "C:\\Users\\Microsoft\\Desktop\\StockManagementAPI\\wwwroot\\chunk-YU4QK6QV.js",
+      "PackagePath": "staticwebassets\\chunk-YU4QK6QV.js"
+    },
+    {
+      "Id": "C:\\Users\\Microsoft\\Desktop\\StockManagementAPI\\wwwroot\\chunk-YU4QK6QV.js.map",
+      "PackagePath": "staticwebassets\\chunk-YU4QK6QV.js.map"
+    },
+    {
+      "Id": "C:\\Users\\Microsoft\\Desktop\\StockManagementAPI\\wwwroot\\chunk-Z34G3GTD.js",
+      "PackagePath": "staticwebassets\\chunk-Z34G3GTD.js"
+    },
+    {
+      "Id": "C:\\Users\\Microsoft\\Desktop\\StockManagementAPI\\wwwroot\\chunk-Z34G3GTD.js.map",
+      "PackagePath": "staticwebassets\\chunk-Z34G3GTD.js.map"
+    },
+    {
+      "Id": "C:\\Users\\Microsoft\\Desktop\\StockManagementAPI\\wwwroot\\chunk-Z5Y7RNA7.js",
+      "PackagePath": "staticwebassets\\chunk-Z5Y7RNA7.js"
+    },
+    {
+      "Id": "C:\\Users\\Microsoft\\Desktop\\StockManagementAPI\\wwwroot\\chunk-Z5Y7RNA7.js.map",
+      "PackagePath": "staticwebassets\\chunk-Z5Y7RNA7.js.map"
+    },
+    {
+      "Id": "C:\\Users\\Microsoft\\Desktop\\StockManagementAPI\\wwwroot\\chunk-ZANUTNKM.js",
+      "PackagePath": "staticwebassets\\chunk-ZANUTNKM.js"
+    },
+    {
+      "Id": "C:\\Users\\Microsoft\\Desktop\\StockManagementAPI\\wwwroot\\chunk-ZANUTNKM.js.map",
+      "PackagePath": "staticwebassets\\chunk-ZANUTNKM.js.map"
+    },
+    {
+      "Id": "C:\\Users\\Microsoft\\Desktop\\StockManagementAPI\\wwwroot\\chunk-ZGJKAFBR.js",
+      "PackagePath": "staticwebassets\\chunk-ZGJKAFBR.js"
+    },
+    {
+      "Id": "C:\\Users\\Microsoft\\Desktop\\StockManagementAPI\\wwwroot\\chunk-ZGJKAFBR.js.map",
+      "PackagePath": "staticwebassets\\chunk-ZGJKAFBR.js.map"
+    },
+    {
+      "Id": "C:\\Users\\Microsoft\\Desktop\\StockManagementAPI\\wwwroot\\chunk-ZO2Y5J2Z.js",
+      "PackagePath": "staticwebassets\\chunk-ZO2Y5J2Z.js"
+    },
+    {
+      "Id": "C:\\Users\\Microsoft\\Desktop\\StockManagementAPI\\wwwroot\\chunk-ZO2Y5J2Z.js.map",
+      "PackagePath": "staticwebassets\\chunk-ZO2Y5J2Z.js.map"
+    },
+    {
+      "Id": "C:\\Users\\Microsoft\\Desktop\\StockManagementAPI\\wwwroot\\dashboard.component.css.map",
+      "PackagePath": "staticwebassets\\dashboard.component.css.map"
+    },
+    {
+      "Id": "C:\\Users\\Microsoft\\Desktop\\StockManagementAPI\\wwwroot\\favicon.ico",
+      "PackagePath": "staticwebassets\\favicon.ico"
+    },
+    {
+      "Id": "C:\\Users\\Microsoft\\Desktop\\StockManagementAPI\\wwwroot\\index.html",
+      "PackagePath": "staticwebassets\\index.html"
+    },
+    {
+      "Id": "C:\\Users\\Microsoft\\Desktop\\StockManagementAPI\\wwwroot\\main-JYDCJG3Z.js",
+      "PackagePath": "staticwebassets\\main-JYDCJG3Z.js"
+    },
+    {
+      "Id": "C:\\Users\\Microsoft\\Desktop\\StockManagementAPI\\wwwroot\\main-NWEJAN7V.js",
+      "PackagePath": "staticwebassets\\main-NWEJAN7V.js"
+    },
+    {
+      "Id": "C:\\Users\\Microsoft\\Desktop\\StockManagementAPI\\wwwroot\\main.js",
+      "PackagePath": "staticwebassets\\main.js"
+    },
+    {
+      "Id": "C:\\Users\\Microsoft\\Desktop\\StockManagementAPI\\wwwroot\\main.js.map",
+      "PackagePath": "staticwebassets\\main.js.map"
+    },
+    {
+      "Id": "C:\\Users\\Microsoft\\Desktop\\StockManagementAPI\\wwwroot\\media\\primeicons-4GST5W3O.woff2",
+      "PackagePath": "staticwebassets\\media\\primeicons-4GST5W3O.woff2"
+    },
+    {
+      "Id": "C:\\Users\\Microsoft\\Desktop\\StockManagementAPI\\wwwroot\\media\\primeicons-DHQU4SEP.svg",
+      "PackagePath": "staticwebassets\\media\\primeicons-DHQU4SEP.svg"
+    },
+    {
+      "Id": "C:\\Users\\Microsoft\\Desktop\\StockManagementAPI\\wwwroot\\media\\primeicons-GEFHGEHP.ttf",
+      "PackagePath": "staticwebassets\\media\\primeicons-GEFHGEHP.ttf"
+    },
+    {
+      "Id": "C:\\Users\\Microsoft\\Desktop\\StockManagementAPI\\wwwroot\\media\\primeicons-P53SE5CV.woff",
+      "PackagePath": "staticwebassets\\media\\primeicons-P53SE5CV.woff"
+    },
+    {
+      "Id": "C:\\Users\\Microsoft\\Desktop\\StockManagementAPI\\wwwroot\\media\\primeicons-RSSEDYLY.eot",
+      "PackagePath": "staticwebassets\\media\\primeicons-RSSEDYLY.eot"
+    },
+    {
+      "Id": "C:\\Users\\Microsoft\\Desktop\\StockManagementAPI\\wwwroot\\media\\primeicons.eot",
+      "PackagePath": "staticwebassets\\media\\primeicons.eot"
+    },
+    {
+      "Id": "C:\\Users\\Microsoft\\Desktop\\StockManagementAPI\\wwwroot\\media\\primeicons.svg",
+      "PackagePath": "staticwebassets\\media\\primeicons.svg"
+    },
+    {
+      "Id": "C:\\Users\\Microsoft\\Desktop\\StockManagementAPI\\wwwroot\\media\\primeicons.ttf",
+      "PackagePath": "staticwebassets\\media\\primeicons.ttf"
+    },
+    {
+      "Id": "C:\\Users\\Microsoft\\Desktop\\StockManagementAPI\\wwwroot\\media\\primeicons.woff",
+      "PackagePath": "staticwebassets\\media\\primeicons.woff"
+    },
+    {
+      "Id": "C:\\Users\\Microsoft\\Desktop\\StockManagementAPI\\wwwroot\\media\\primeicons.woff2",
+      "PackagePath": "staticwebassets\\media\\primeicons.woff2"
+    },
+    {
+      "Id": "C:\\Users\\Microsoft\\Desktop\\StockManagementAPI\\wwwroot\\polyfills-B6TNHZQ6.js",
+      "PackagePath": "staticwebassets\\polyfills-B6TNHZQ6.js"
+    },
+    {
+      "Id": "C:\\Users\\Microsoft\\Desktop\\StockManagementAPI\\wwwroot\\polyfills.js",
+      "PackagePath": "staticwebassets\\polyfills.js"
+    },
+    {
+      "Id": "C:\\Users\\Microsoft\\Desktop\\StockManagementAPI\\wwwroot\\polyfills.js.map",
+      "PackagePath": "staticwebassets\\polyfills.js.map"
+    },
+    {
+      "Id": "C:\\Users\\Microsoft\\Desktop\\StockManagementAPI\\wwwroot\\products.component.css.map",
+      "PackagePath": "staticwebassets\\products.component.css.map"
+    },
+    {
+      "Id": "C:\\Users\\Microsoft\\Desktop\\StockManagementAPI\\wwwroot\\profile-page.component.css.map",
+      "PackagePath": "staticwebassets\\profile-page.component.css.map"
+    },
+    {
+      "Id": "C:\\Users\\Microsoft\\Desktop\\StockManagementAPI\\wwwroot\\reports.component.css.map",
+      "PackagePath": "staticwebassets\\reports.component.css.map"
+    },
+    {
+      "Id": "C:\\Users\\Microsoft\\Desktop\\StockManagementAPI\\wwwroot\\shell.component.css.map",
+      "PackagePath": "staticwebassets\\shell.component.css.map"
+    },
+    {
+      "Id": "C:\\Users\\Microsoft\\Desktop\\StockManagementAPI\\wwwroot\\stock-movements.component.css.map",
+      "PackagePath": "staticwebassets\\stock-movements.component.css.map"
+    },
+    {
+      "Id": "C:\\Users\\Microsoft\\Desktop\\StockManagementAPI\\wwwroot\\styles-FQLWLUL5.css",
+      "PackagePath": "staticwebassets\\styles-FQLWLUL5.css"
+    },
+    {
+      "Id": "C:\\Users\\Microsoft\\Desktop\\StockManagementAPI\\wwwroot\\styles.css",
+      "PackagePath": "staticwebassets\\styles.css"
+    },
+    {
+      "Id": "C:\\Users\\Microsoft\\Desktop\\StockManagementAPI\\wwwroot\\styles.css.map",
+      "PackagePath": "staticwebassets\\styles.css.map"
+    },
+    {
+      "Id": "C:\\Users\\Microsoft\\Desktop\\StockManagementAPI\\wwwroot\\suppliers.component.css.map",
+      "PackagePath": "staticwebassets\\suppliers.component.css.map"
+    },
+    {
+      "Id": "C:\\Users\\Microsoft\\Desktop\\StockManagementAPI\\wwwroot\\uploads\\product-images\\e55d4c12f404439c81231890313d1863.png",
+      "PackagePath": "staticwebassets\\uploads\\product-images\\e55d4c12f404439c81231890313d1863.png"
+    },
+    {
+      "Id": "C:\\Users\\Microsoft\\Desktop\\StockManagementAPI\\wwwroot\\warehouses.component.css.map",
+      "PackagePath": "staticwebassets\\warehouses.component.css.map"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.StockManagementAPI.Microsoft.AspNetCore.StaticWebAssetEndpoints.props",
+      "PackagePath": "build\\Microsoft.AspNetCore.StaticWebAssetEndpoints.props"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.StockManagementAPI.Microsoft.AspNetCore.StaticWebAssets.props",
+      "PackagePath": "build\\Microsoft.AspNetCore.StaticWebAssets.props"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.build.StockManagementAPI.props",
+      "PackagePath": "build\\StockManagementAPI.props"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.buildMultiTargeting.StockManagementAPI.props",
+      "PackagePath": "buildMultiTargeting\\StockManagementAPI.props"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.buildTransitive.StockManagementAPI.props",
+      "PackagePath": "buildTransitive\\StockManagementAPI.props"
+    }
+  ],
+  "ElementsToRemove": []
+}

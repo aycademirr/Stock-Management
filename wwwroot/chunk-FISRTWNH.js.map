@@ -1,0 +1,7 @@
+{
+  "version": 3,
+  "sources": ["src/app/core/services/reports-archive-api.service.ts"],
+  "sourcesContent": ["import { HttpClient } from '@angular/common/http';\nimport { inject, Injectable } from '@angular/core';\nimport { environment } from '../../../environments/environment';\nimport {\n  SaveStoredReportRequestDto,\n  StoredReportListItemDto,\n} from '../models/api.models';\n\n@Injectable({ providedIn: 'root' })\nexport class ReportsArchiveApiService {\n  private readonly http = inject(HttpClient);\n  private readonly base = `${environment.apiUrl}/api/reports-archive`;\n\n  list() {\n    return this.http.get<StoredReportListItemDto[]>(this.base);\n  }\n\n  saveCsv(dto: SaveStoredReportRequestDto) {\n    return this.http.post<StoredReportListItemDto>(`${this.base}/csv`, dto);\n  }\n\n  downloadUrl(id: number): string {\n    return `${this.base}/${id}/download`;\n  }\n}\n"],
+  "mappings": ";;;;;;;;;;;;;;AASM,IAAO,2BAAP,MAAO,0BAAwB;EAClB,OAAO,OAAO,UAAU;EACxB,OAAO,GAAG,YAAY,MAAM;EAE7C,OAAI;AACF,WAAO,KAAK,KAAK,IAA+B,KAAK,IAAI;EAC3D;EAEA,QAAQ,KAA+B;AACrC,WAAO,KAAK,KAAK,KAA8B,GAAG,KAAK,IAAI,QAAQ,GAAG;EACxE;EAEA,YAAY,IAAU;AACpB,WAAO,GAAG,KAAK,IAAI,IAAI,EAAE;EAC3B;;qCAdW,2BAAwB;EAAA;4EAAxB,2BAAwB,SAAxB,0BAAwB,WAAA,YADX,OAAM,CAAA;;;sEACnB,0BAAwB,CAAA;UADpC;WAAW,EAAE,YAAY,OAAM,CAAE;;;",
+  "names": []
+}

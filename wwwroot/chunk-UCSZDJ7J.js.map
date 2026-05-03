@@ -1,0 +1,7 @@
+{
+  "version": 3,
+  "sources": ["src/app/core/services/supplier-api.service.ts"],
+  "sourcesContent": ["import { HttpClient } from '@angular/common/http';\nimport { inject, Injectable } from '@angular/core';\nimport { environment } from '../../../environments/environment';\nimport {\n  CreateSupplierDto,\n  SupplierDto,\n  UpdateSupplierDto,\n} from '../models/api.models';\n\n@Injectable({ providedIn: 'root' })\nexport class SupplierApiService {\n  private readonly http = inject(HttpClient);\n  private readonly base = `${environment.apiUrl}/api/suppliers`;\n\n  getAll() {\n    return this.http.get<SupplierDto[]>(this.base);\n  }\n\n  create(dto: CreateSupplierDto) {\n    return this.http.post<SupplierDto>(this.base, dto);\n  }\n\n  update(id: number, dto: UpdateSupplierDto) {\n    return this.http.put<void>(`${this.base}/${id}`, dto);\n  }\n\n  delete(id: number) {\n    return this.http.delete<void>(`${this.base}/${id}`);\n  }\n}\n"],
+  "mappings": ";;;;;;;;;;;;;;AAUM,IAAO,qBAAP,MAAO,oBAAkB;EACZ,OAAO,OAAO,UAAU;EACxB,OAAO,GAAG,YAAY,MAAM;EAE7C,SAAM;AACJ,WAAO,KAAK,KAAK,IAAmB,KAAK,IAAI;EAC/C;EAEA,OAAO,KAAsB;AAC3B,WAAO,KAAK,KAAK,KAAkB,KAAK,MAAM,GAAG;EACnD;EAEA,OAAO,IAAY,KAAsB;AACvC,WAAO,KAAK,KAAK,IAAU,GAAG,KAAK,IAAI,IAAI,EAAE,IAAI,GAAG;EACtD;EAEA,OAAO,IAAU;AACf,WAAO,KAAK,KAAK,OAAa,GAAG,KAAK,IAAI,IAAI,EAAE,EAAE;EACpD;;qCAlBW,qBAAkB;EAAA;4EAAlB,qBAAkB,SAAlB,oBAAkB,WAAA,YADL,OAAM,CAAA;;;sEACnB,oBAAkB,CAAA;UAD9B;WAAW,EAAE,YAAY,OAAM,CAAE;;;",
+  "names": []
+}

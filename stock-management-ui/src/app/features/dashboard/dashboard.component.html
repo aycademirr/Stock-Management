@@ -1,0 +1,299 @@
+@if (loading) {
+  <div class="loading-wrap">
+    <p-progressSpinner strokeWidth="4" />
+  </div>
+} @else if (summary) {
+  <div class="dash-strip">
+    <p-dropdown
+      [options]="categoryFilterOptions"
+      [(ngModel)]="selectedCategoryId"
+      optionLabel="label"
+      optionValue="value"
+      placeholder="Tüm Kategoriler"
+      [showClear]="false"
+      styleClass="strip-dd"
+    />
+    <input
+      pInputText
+      type="text"
+      class="strip-search"
+      placeholder="Ürün, barkod no veya kategori…"
+      [(ngModel)]="stripSearchQuery"
+    />
+  </div>
+
+  <div class="kpi-row">
+    <p-card styleClass="kpi-tile kpi-tile--blue">
+      <div class="kpi-inner">
+        <i class="pi pi-box kpi-ico"></i>
+        <div>
+          <div class="kpi-title">Toplam ürün</div>
+          <div class="kpi-num">{{ summary.totalProducts }}</div>
+          <div
+            class="kpi-trend"
+            [class.kpi-trend--up]="productMonthTrend(summary).tone === 'up'"
+            [class.kpi-trend--down]="productMonthTrend(summary).tone === 'down'"
+          >
+            {{ productMonthTrend(summary).text }}
+          </div>
+        </div>
+      </div>
+    </p-card>
+
+    <p-card styleClass="kpi-tile kpi-tile--red">
+      <div class="kpi-inner">
+        <i class="pi pi-exclamation-triangle kpi-ico"></i>
+        <div>
+          <div class="kpi-title">Kritik stok</div>
+          <div class="kpi-num">{{ summary.criticalStockCount }}</div>
+          <div
+            class="kpi-trend"
+            [class.kpi-trend--alert]="summary.criticalStockCount > 0"
+          >
+            {{ criticalSub(summary) }}
+          </div>
+        </div>
+      </div>
+    </p-card>
+
+    <p-card styleClass="kpi-tile kpi-tile--green">
+      <div class="kpi-inner">
+        <i class="pi pi-arrow-right kpi-ico"></i>
+        <div>
+          <div class="kpi-title">Bugünkü giriş (adet)</div>
+          <div class="kpi-num">{{ summary.todayInboundMovements }}</div>
+          <div
+            class="kpi-trend"
+            [class.kpi-trend--up]="todayInTrend(summary).tone === 'up'"
+            [class.kpi-trend--down]="todayInTrend(summary).tone === 'down'"
+          >
+            {{ todayInTrend(summary).text }}
+          </div>
+        </div>
+      </div>
+    </p-card>
+  </div>
+
+  <div class="action-row">
+    <a
+      routerLink="/products"
+      pButton
+      type="button"
+      label="+ Ürün ekle"
+      icon="pi pi-plus"
+      class="p-button-success"
+    ></a>
+    <span class="action-hint"
+      >Sol menüden <strong>Ürün yönetimi</strong> aynı listeye gider; orada
+      <strong>+ Yeni ürün</strong> ile kayıt açarsınız.</span
+    >
+    <a
+      routerLink="/categories"
+      pButton
+      type="button"
+      label="Kategoriler"
+      icon="pi pi-tags"
+      class="p-button-outlined action-cat"
+    ></a>
+  </div>
+
+  <div class="main-split">
+    <p-card header="Ürün listesi" styleClass="panel-dark">
+      <p-toolbar styleClass="tbl-toolbar">
+        <ng-template pTemplate="end">
+          <button
+            pButton
+            type="button"
+            icon="pi pi-download"
+            class="p-button-outlined p-button-sm"
+            pTooltip="CSV"
+            (click)="exportProductsCsv()"
+          ></button>
+        </ng-template>
+      </p-toolbar>
+      <p-table
+        [value]="filteredDashboardProducts()"
+        [paginator]="true"
+        [rows]="8"
+        [tableStyle]="{ 'min-width': '100%' }"
+        dataKey="id"
+      >
+        <ng-template pTemplate="caption">
+          <span class="cap-hint">Tabloda sıralama ve filtre</span>
+        </ng-template>
+        <ng-template pTemplate="header">
+          <tr>
+            <th class="col-thumb">Resim</th>
+            <th pSortableColumn="name">
+              Ürün adı <p-sortIcon field="name" />
+            </th>
+            <th pSortableColumn="categoryName">
+              Kategori <p-sortIcon field="categoryName" />
+            </th>
+            <th pSortableColumn="stockQuantity">
+              Stok <p-sortIcon field="stockQuantity" />
+            </th>
+            <th>Stok durumu</th>
+            <th class="col-actions">İşlemler</th>
+          </tr>
+        </ng-template>
+        <ng-template pTemplate="body" let-p>
+          <tr>
+            <td class="col-thumb">
+              <img
+                class="product-thumb"
+                [src]="productImageSrc(p)"
+                [alt]="p.name"
+                (error)="onProductImageError($event)"
+              />
+            </td>
+            <td>{{ p.name }}</td>
+            <td>{{ p.categoryName }}</td>
+            <td>{{ p.stockQuantity }}</td>
+            <td>
+              <p-tag [value]="stockLabel(p)" [severity]="stockSeverity(p)" />
+            </td>
+            <td class="col-actions">
+              <a
+                [routerLink]="['/products']"
+                [queryParams]="{ editId: p.id }"
+                pButton
+                type="button"
+                icon="pi pi-pencil"
+                class="p-button-rounded p-button-info p-button-sm act-btn"
+                pTooltip="Düzenle"
+              ></a>
+              <button
+                pButton
+                type="button"
+                icon="pi pi-trash"
+                class="p-button-rounded p-button-danger p-button-sm act-btn"
+                pTooltip="Sil"
+                (click)="confirmDelete(p)"
+              ></button>
+              <a
+                [routerLink]="['/products']"
+                [queryParams]="{ quickMove: p.id, dir: 'in' }"
+                pButton
+                type="button"
+                icon="pi pi-plus"
+                class="p-button-rounded p-button-success p-button-sm act-btn"
+                pTooltip="Hızlı giriş"
+              ></a>
+              <a
+                [routerLink]="['/products']"
+                [queryParams]="{ quickMove: p.id, dir: 'out' }"
+                pButton
+                type="button"
+                icon="pi pi-minus"
+                class="p-button-rounded p-button-warning p-button-sm act-btn"
+                pTooltip="Hızlı çıkış"
+              ></a>
+            </td>
+          </tr>
+        </ng-template>
+        <ng-template pTemplate="emptymessage">
+          <tr>
+            <td colspan="6">Kayıt yok.</td>
+          </tr>
+        </ng-template>
+      </p-table>
+    </p-card>
+
+    <div class="charts-col">
+      <p-card header="Son 7 gün — giriş/çıkış (adet)" styleClass="panel-dark chart-panel">
+        @if (barData) {
+          <p-chart type="bar" [data]="barData" [options]="barOptions" />
+        } @else {
+          <p class="empty-hint">Veri yok.</p>
+        }
+      </p-card>
+
+      <p-card header="Mevcut kategori dağılımı (stok birimi)" styleClass="panel-dark chart-panel">
+        @if (summary) {
+          <div class="donut-wrap" [class.donut-wrap--no-chart]="!donutData">
+            @if (donutData) {
+              <p-chart type="doughnut" [data]="donutData" [options]="donutOptions" />
+            }
+            <div class="donut-mid" [class.donut-mid--solo]="!donutData">
+              <span class="donut-big">{{ donutTotalStock }}</span>
+              <span class="donut-sub">Toplam stok</span>
+              <span class="donut-sub donut-sub--muted">{{ summary.totalCategories }} kategori</span>
+            </div>
+          </div>
+        } @else {
+          <p class="empty-hint">Kategori / ürün yok.</p>
+        }
+      </p-card>
+    </div>
+  </div>
+
+  <div class="bottom-split">
+    <p-card header="Kritik stoktaki ürünler" styleClass="panel-dark">
+      <p-table [value]="lowStockProducts" [tableStyle]="{ 'min-width': '100%' }">
+        <ng-template pTemplate="header">
+          <tr>
+            <th class="col-thumb">Resim</th>
+            <th>Ürün</th>
+            <th>Stok</th>
+          </tr>
+        </ng-template>
+        <ng-template pTemplate="body" let-p>
+          <tr>
+            <td class="col-thumb">
+              <img
+                class="product-thumb"
+                [src]="productImageSrc(p)"
+                [alt]="p.name"
+                (error)="onProductImageError($event)"
+              />
+            </td>
+            <td>{{ p.name }}</td>
+            <td>
+              <p-tag [value]="p.stockQuantity.toString()" severity="danger" />
+            </td>
+          </tr>
+        </ng-template>
+        <ng-template pTemplate="emptymessage">
+          <tr>
+            <td colspan="3">Kritik stokta ürün yok.</td>
+          </tr>
+        </ng-template>
+      </p-table>
+    </p-card>
+
+    <div class="bottom-right-stack">
+      <p-card header="Stok trendi (günlük adet)" styleClass="panel-dark chart-panel">
+        @if (lineData) {
+          <p-chart type="line" [data]="lineData" [options]="lineOptions" />
+        } @else {
+          <p class="empty-hint">Veri yok.</p>
+        }
+      </p-card>
+
+      <p-card header="Son hareketler" styleClass="panel-dark timeline-wrap">
+        @if (movementTimeline.length) {
+          <p-timeline [value]="movementTimeline" align="left" styleClass="dash-tl">
+            <ng-template pTemplate="marker" let-event>
+              <span
+                class="tl-dot"
+                [style.backgroundColor]="event.color"
+              >
+                <i [class]="event.icon + ' tl-ico'"></i>
+              </span>
+            </ng-template>
+            <ng-template pTemplate="content" let-event>
+              <div class="tl-block">
+                <div class="tl-name">{{ event.status }}</div>
+                <div class="tl-sub">{{ event.detail }}</div>
+                <div class="tl-time">{{ event.date | date: 'short' }}</div>
+              </div>
+            </ng-template>
+          </p-timeline>
+        } @else {
+          <p class="empty-hint">Hareket yok.</p>
+        }
+      </p-card>
+    </div>
+  </div>
+}

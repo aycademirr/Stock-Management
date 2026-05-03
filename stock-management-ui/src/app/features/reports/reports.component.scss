@@ -1,0 +1,17 @@
+.intro {
+  margin: 0 0 1.25rem;
+  line-height: 1.5;
+  color: var(--text-color-secondary);
+}
+
+.empty {
+  margin: 0 0 1rem;
+  color: var(--text-color-secondary);
+}
+
+:host ::ng-deep .reports-spinner {
+  display: block;
+  margin: 2rem auto;
+  width: 3rem;
+  height: 3rem;
+}

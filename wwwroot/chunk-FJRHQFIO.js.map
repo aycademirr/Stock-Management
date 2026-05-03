@@ -1,0 +1,7 @@
+{
+  "version": 3,
+  "sources": ["src/app/core/services/warehouse-api.service.ts"],
+  "sourcesContent": ["import { HttpClient } from '@angular/common/http';\nimport { inject, Injectable } from '@angular/core';\nimport { environment } from '../../../environments/environment';\nimport {\n  CreateWarehouseDto,\n  UpdateWarehouseDto,\n  WarehouseDto,\n} from '../models/api.models';\n\n@Injectable({ providedIn: 'root' })\nexport class WarehouseApiService {\n  private readonly http = inject(HttpClient);\n  private readonly base = `${environment.apiUrl}/api/warehouses`;\n\n  getAll() {\n    return this.http.get<WarehouseDto[]>(this.base);\n  }\n\n  create(dto: CreateWarehouseDto) {\n    return this.http.post<WarehouseDto>(this.base, dto);\n  }\n\n  update(id: number, dto: UpdateWarehouseDto) {\n    return this.http.put<void>(`${this.base}/${id}`, dto);\n  }\n\n  delete(id: number) {\n    return this.http.delete<void>(`${this.base}/${id}`);\n  }\n}\n"],
+  "mappings": ";;;;;;;;;;;;;;AAUM,IAAO,sBAAP,MAAO,qBAAmB;EACb,OAAO,OAAO,UAAU;EACxB,OAAO,GAAG,YAAY,MAAM;EAE7C,SAAM;AACJ,WAAO,KAAK,KAAK,IAAoB,KAAK,IAAI;EAChD;EAEA,OAAO,KAAuB;AAC5B,WAAO,KAAK,KAAK,KAAmB,KAAK,MAAM,GAAG;EACpD;EAEA,OAAO,IAAY,KAAuB;AACxC,WAAO,KAAK,KAAK,IAAU,GAAG,KAAK,IAAI,IAAI,EAAE,IAAI,GAAG;EACtD;EAEA,OAAO,IAAU;AACf,WAAO,KAAK,KAAK,OAAa,GAAG,KAAK,IAAI,IAAI,EAAE,EAAE;EACpD;;qCAlBW,sBAAmB;EAAA;4EAAnB,sBAAmB,SAAnB,qBAAmB,WAAA,YADN,OAAM,CAAA;;;sEACnB,qBAAmB,CAAA;UAD/B;WAAW,EAAE,YAAY,OAAM,CAAE;;;",
+  "names": []
+}

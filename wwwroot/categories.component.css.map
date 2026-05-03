@@ -1,0 +1,7 @@
+{
+  "version": 3,
+  "sources": ["src/app/features/categories/categories.component.scss"],
+  "sourcesContent": [".loading-wrap {\r\n  display: flex;\r\n  justify-content: center;\r\n  padding: 3rem;\r\n}\r\n\r\n.form-grid .field {\r\n  display: flex;\r\n  flex-direction: column;\r\n  gap: 0.35rem;\r\n}\r\n\r\n.w-full {\r\n  width: 100%;\r\n}\r\n"],
+  "mappings": ";AAAA,CAAA;AACE,WAAA;AACA,mBAAA;AACA,WAAA;;AAGF,CAAA,UAAA,CAAA;AACE,WAAA;AACA,kBAAA;AACA,OAAA;;AAGF,CAAA;AACE,SAAA;;",
+  "names": []
+}

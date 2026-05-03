@@ -1,0 +1,17 @@
+[
+  {
+    "userName": "admin",
+    "email": "admin@yerel.local",
+    "passwordPlain": "admin"
+  },
+  {
+    "userName": "Ay\u00E7a",
+    "email": "ayca@gmail.com",
+    "passwordPlain": "123.Abc"
+  },
+  {
+    "userName": "Rana",
+    "email": "rana@gmail.com",
+    "passwordPlain": "123.Abc"
+  }
+]

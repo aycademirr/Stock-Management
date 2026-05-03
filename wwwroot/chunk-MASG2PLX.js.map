@@ -1,0 +1,7 @@
+{
+  "version": 3,
+  "sources": ["src/app/core/utils/asset-image-url.ts"],
+  "sourcesContent": ["/**\r\n * `assets/products/çanta.jfif` gibi yolları tarayıcıda güvenli yüklemek için\r\n * dosya adını encode eder (Türkçe karakter sorunlarını azaltır).\r\n */\r\nexport function encodeAssetImageSrc(path: string): string {\r\n  const trimmed = path.trim();\r\n  const prefix = 'assets/products/';\r\n  if (!trimmed.startsWith(prefix)) {\r\n    return trimmed;\r\n  }\r\n  const file = trimmed.slice(prefix.length);\r\n  if (!file) return trimmed;\r\n  return prefix + encodeURIComponent(file);\r\n}\r\n"],
+  "mappings": ";AAIM,SAAU,oBAAoB,MAAY;AAC9C,QAAM,UAAU,KAAK,KAAI;AACzB,QAAM,SAAS;AACf,MAAI,CAAC,QAAQ,WAAW,MAAM,GAAG;AAC/B,WAAO;EACT;AACA,QAAM,OAAO,QAAQ,MAAM,OAAO,MAAM;AACxC,MAAI,CAAC;AAAM,WAAO;AAClB,SAAO,SAAS,mBAAmB,IAAI;AACzC;",
+  "names": []
+}

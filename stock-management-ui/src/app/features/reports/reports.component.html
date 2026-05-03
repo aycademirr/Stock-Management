@@ -1,0 +1,45 @@
+<p-card header="Raporlar">
+  <p class="intro">
+    Dashboard’daki <strong>Ürün listesi</strong> kartından indirdiğiniz CSV dosyaları burada da saklanır; aşağıdan tekrar indirebilirsiniz.
+  </p>
+
+  @if (loading) {
+    <p-progressSpinner strokeWidth="4" styleClass="reports-spinner" />
+  } @else if (reports.length === 0) {
+    <p class="empty">Henüz kayıtlı rapor yok. Dashboard’da CSV dışa aktarın.</p>
+    <a routerLink="/dashboard" pButton label="Dashboard'a git" icon="pi pi-chart-bar"></a>
+  } @else {
+    <p-table [value]="reports" styleClass="p-datatable-sm" [tableStyle]="{ 'min-width': '32rem' }">
+      <ng-template pTemplate="header">
+        <tr>
+          <th>Başlık</th>
+          <th pSortableColumn="rowCount">
+            Satır <p-sortIcon field="rowCount" />
+          </th>
+          <th pSortableColumn="createdUtc">
+            Tarih <p-sortIcon field="createdUtc" />
+          </th>
+          <th style="width: 8rem">İşlem</th>
+        </tr>
+      </ng-template>
+      <ng-template pTemplate="body" let-r>
+        <tr>
+          <td>{{ r.title }}</td>
+          <td>{{ r.rowCount }}</td>
+          <td>{{ r.createdUtc | date : 'dd.MM.yyyy HH:mm' }}</td>
+          <td>
+            <button
+              type="button"
+              pButton
+              icon="pi pi-download"
+              class="p-button-text p-button-success"
+              pTooltip="CSV indir"
+              tooltipPosition="left"
+              (click)="download(r)"
+            ></button>
+          </td>
+        </tr>
+      </ng-template>
+    </p-table>
+  }
+</p-card>

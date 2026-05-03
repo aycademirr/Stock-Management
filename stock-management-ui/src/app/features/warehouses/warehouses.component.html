@@ -1,0 +1,98 @@
+<p-toolbar>
+  <ng-template pTemplate="start">
+    <button
+      pButton
+      type="button"
+      icon="pi pi-refresh"
+      class="p-button-text"
+      (click)="load()"
+      pTooltip="Yenile"
+    ></button>
+    <button
+      pButton
+      type="button"
+      label="Yeni depo"
+      icon="pi pi-plus"
+      (click)="openNew()"
+    ></button>
+  </ng-template>
+</p-toolbar>
+
+@if (loading) {
+  <div class="loading-wrap">
+    <p-progressSpinner strokeWidth="4" />
+  </div>
+} @else {
+  <p-table [value]="rows" [tableStyle]="{ 'min-width': '28rem' }">
+    <ng-template pTemplate="header">
+      <tr>
+        <th>Ad</th>
+        <th>Kod</th>
+        <th style="width: 8rem">İşlemler</th>
+      </tr>
+    </ng-template>
+    <ng-template pTemplate="body" let-row>
+      <tr>
+        <td>{{ row.name }}</td>
+        <td>{{ row.code || "—" }}</td>
+        <td>
+          <button
+            pButton
+            type="button"
+            icon="pi pi-pencil"
+            class="p-button-text p-button-sm"
+            (click)="openEdit(row)"
+          ></button>
+          <button
+            pButton
+            type="button"
+            icon="pi pi-trash"
+            class="p-button-text p-button-danger p-button-sm"
+            (click)="delete(row)"
+          ></button>
+        </td>
+      </tr>
+    </ng-template>
+    <ng-template pTemplate="emptymessage">
+      <tr>
+        <td colspan="3">Depo yok.</td>
+      </tr>
+    </ng-template>
+  </p-table>
+}
+
+<p-dialog
+  [header]="editingId === null ? 'Yeni depo' : 'Depo düzenle'"
+  [(visible)]="dialogVisible"
+  [modal]="true"
+  [style]="{ width: '22rem' }"
+  [draggable]="false"
+>
+  <form [formGroup]="form" class="form-grid">
+    <div class="field">
+      <label for="wname">Ad</label>
+      <input id="wname" pInputText formControlName="name" class="w-full" />
+    </div>
+    <div class="field">
+      <label for="wcode">Kod (isteğe bağlı)</label>
+      <input id="wcode" pInputText formControlName="code" class="w-full" />
+    </div>
+  </form>
+  <ng-template pTemplate="footer">
+    <button
+      pButton
+      type="button"
+      label="İptal"
+      class="p-button-text"
+      (click)="dialogVisible = false"
+    ></button>
+    <button
+      pButton
+      type="button"
+      label="Kaydet"
+      icon="pi pi-check"
+      [loading]="saving"
+      (click)="save()"
+    ></button>
+  </ng-template>
+</p-dialog>

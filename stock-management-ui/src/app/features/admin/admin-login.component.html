@@ -1,0 +1,228 @@
+<p-toast position="top-center" />
+
+<p-dialog
+  header="Yeni hesap"
+  [(visible)]="showRegisterDialog"
+  [modal]="true"
+  [style]="{ width: 'min(100%, 28rem)' }"
+  [draggable]="false"
+  [dismissableMask]="true"
+>
+  <div class="dlg-stack">
+    <div class="dlg-field">
+      <p-floatlabel variant="on">
+        <input pInputText id="regUser" name="regUser" [(ngModel)]="regUserName" class="w-full" autocomplete="username" />
+        <label for="regUser">Kullanıcı adı</label>
+      </p-floatlabel>
+    </div>
+    <div class="dlg-field">
+      <p-floatlabel variant="on">
+        <input pInputText id="regMail" name="regMail" type="email" [(ngModel)]="regEmail" class="w-full" autocomplete="email" />
+        <label for="regMail">E-posta</label>
+      </p-floatlabel>
+    </div>
+    <div class="dlg-field">
+      <p-floatlabel variant="on">
+        <p-password
+          inputId="regPass"
+          name="regPass"
+          [(ngModel)]="regPassword"
+          [feedback]="true"
+          [toggleMask]="true"
+          styleClass="w-full pwd-block"
+          inputStyleClass="w-full"
+          autocomplete="new-password"
+        />
+        <label for="regPass">Şifre</label>
+      </p-floatlabel>
+    </div>
+    <div class="dlg-field">
+      <p-floatlabel variant="on">
+        <p-password
+          inputId="regPass2"
+          name="regPass2"
+          [(ngModel)]="regConfirmPassword"
+          [feedback]="false"
+          [toggleMask]="true"
+          styleClass="w-full pwd-block"
+          inputStyleClass="w-full"
+          autocomplete="new-password"
+        />
+        <label for="regPass2">Şifre tekrar</label>
+      </p-floatlabel>
+    </div>
+  </div>
+  <ng-template pTemplate="footer">
+    <button pButton type="button" label="İptal" class="p-button-text" (click)="showRegisterDialog = false"></button>
+    <button pButton type="button" label="Kayıt ol" icon="pi pi-user-plus" (click)="submitRegister()"></button>
+  </ng-template>
+</p-dialog>
+
+<div class="admin-page">
+  <section class="admin-left" aria-label="Tanıtım">
+    <div class="admin-left__bg" aria-hidden="true"></div>
+    <div class="admin-left__inner">
+      <header class="brand-block">
+        <div class="brand-block__logo">
+          <i class="pi pi-box" aria-hidden="true"></i>
+        </div>
+        <h1 class="brand-block__title">Stok Yönetim Sistemi</h1>
+        <p class="brand-block__lead">Stoklarınızı kolayca yönetin, kontrol sizde olsun.</p>
+      </header>
+
+      <div class="admin-left__row">
+        <ul class="feature-list">
+          <li class="feature-list__item">
+            <span class="feature-list__icon feature-list__icon--blue"><i class="pi pi-box"></i></span>
+            <div>
+              <strong>Ürün Yönetimi</strong>
+              <p>Ürünlerinizi ekleyin, güncelleyin ve kategorilere ayırın.</p>
+            </div>
+          </li>
+          <li class="feature-list__item">
+            <span class="feature-list__icon feature-list__icon--green"><i class="pi pi-sync"></i></span>
+            <div>
+              <strong>Stok Takibi</strong>
+              <p>Giriş — çıkış hareketleri ile stok durumunu anlık takip edin.</p>
+            </div>
+          </li>
+          <li class="feature-list__item">
+            <span class="feature-list__icon feature-list__icon--orange"><i class="pi pi-bell"></i></span>
+            <div>
+              <strong>Kritik Uyarılar</strong>
+              <p>Kritik stok seviyelerindeki ürünler için anında uyarı alın.</p>
+            </div>
+          </li>
+          <li class="feature-list__item">
+            <span class="feature-list__icon feature-list__icon--violet"><i class="pi pi-chart-bar"></i></span>
+            <div>
+              <strong>Raporlar</strong>
+              <p>Stok özetleri ve hareket raporlarıyla veriye dayalı karar verin.</p>
+            </div>
+          </li>
+        </ul>
+
+        <div class="hero-art" aria-hidden="true">
+          <div class="hero-art__frame">
+            <img
+              class="hero-art__img"
+              src="/admin-hero-warehouse.png"
+              alt=""
+              width="1024"
+              height="640"
+              decoding="async"
+              fetchpriority="high"
+            />
+          </div>
+        </div>
+      </div>
+
+      <p class="admin-left__copy">© {{ year }} Stok Yönetim Sistemi. Tüm hakları saklıdır.</p>
+    </div>
+  </section>
+
+  <section class="admin-right">
+    <div class="login-card">
+      <div class="login-card__lock">
+        <i class="pi pi-lock" aria-hidden="true"></i>
+      </div>
+      <h2 class="login-card__title">Hoş Geldiniz</h2>
+      <p class="login-card__sub">Devam etmek için lütfen giriş yapın.</p>
+
+      <form class="login-form" (ngSubmit)="login()">
+        <div class="fld-block">
+          <label class="fld-label" for="adminUser">Kullanıcı adı</label>
+          <input
+            pInputText
+            id="adminUser"
+            name="adminUser"
+            type="text"
+            autocomplete="username"
+            [(ngModel)]="username"
+            class="fld-input"
+          />
+        </div>
+
+        <div class="fld-block">
+          <label class="fld-label" for="adminPass">Şifre</label>
+          <p-password
+            inputId="adminPass"
+            name="adminPass"
+            [(ngModel)]="password"
+            [feedback]="false"
+            [toggleMask]="true"
+            styleClass="fld-pwd"
+            inputStyleClass="fld-input fld-input--pwd"
+            autocomplete="current-password"
+          />
+        </div>
+
+        <div class="login-row login-row--remember">
+          <div class="remember">
+            <p-checkbox inputId="remember" [(ngModel)]="rememberMe" [binary]="true" name="remember" />
+            <label for="remember">Beni hatırla</label>
+          </div>
+        </div>
+
+        <button pButton type="submit" class="btn-primary" icon="pi pi-arrow-right" iconPos="right" label="Giriş Yap"></button>
+      </form>
+
+      <button
+        pButton
+        type="button"
+        label="Kayıt ol"
+        icon="pi pi-user-plus"
+        class="btn-register"
+        [outlined]="true"
+        (click)="openRegister()"
+      ></button>
+    </div>
+
+    <p class="signup-line">
+      Hesabınız yok mu?
+      <button type="button" class="linkish linkish--bold" (click)="openRegister()">Kayıt olun</button>
+    </p>
+
+    <aside class="recent-ops" aria-label="Son stok hareketleri">
+      <div class="recent-ops__head">
+        <h3 class="recent-ops__title">
+          <i class="pi pi-history" aria-hidden="true"></i>
+          Son yapılan işlemler
+        </h3>
+        <p class="recent-ops__hint">Sistemdeki son stok giriş ve çıkış kayıtları</p>
+      </div>
+      @if (recentLoading) {
+        <div class="recent-ops__state">
+          <p-progressSpinner strokeWidth="3" [style]="{ width: '2.25rem', height: '2.25rem' }" />
+        </div>
+      } @else if (recentLoadFailed) {
+        <p class="recent-ops__empty recent-ops__empty--err">Hareket listesi yüklenemedi.</p>
+      } @else if (recentRows.length === 0) {
+        <p class="recent-ops__empty">Henüz kayıtlı hareket yok.</p>
+      } @else {
+        <ul class="recent-ops__list">
+          @for (r of recentRows; track r.id) {
+            <li class="recent-ops__item">
+              <div class="recent-ops__main">
+                <span class="recent-ops__name">{{ r.productName }}</span>
+                <p-tag
+                  [value]="r.movementType === 'IN' ? 'Giriş' : 'Çıkış'"
+                  [severity]="r.movementType === 'IN' ? 'success' : 'warn'"
+                  [rounded]="true"
+                />
+              </div>
+              <div class="recent-ops__meta">
+                <span class="recent-ops__qty"
+                  >{{ r.warehouseName }} · {{ r.quantity }} adet</span
+                >
+                <time class="recent-ops__date" [attr.datetime]="r.date">{{
+                  r.date | date: 'short'
+                }}</time>
+              </div>
+            </li>
+          }
+        </ul>
+      }
+    </aside>
+  </section>
+</div>
